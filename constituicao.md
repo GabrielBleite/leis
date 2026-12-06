@@ -1,14 +1,37 @@
+---
+titulo: "Constituição da República Federativa do Brasil de 1988"
+tipo: "Constituição"
+numero: ""
+data: 1988-10-05
+ementa: "Constituição da República Federativa do Brasil, texto compilado com todas as emendas (até a EC 142/2026)."
+revogada: false
+versao_texto: "compilada (texto vigente, Planalto)"
+urn: "urn:lex:br:federal:constituicao:1988-10-05;1988"
+fonte: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+baixado_em: 2026-12-06
+atualizado_por: "atualização local pós-snapshot (fonte: Planalto)"
+---
 # Constituição da República Federativa do Brasil de 1988
 
-> Fonte: [texto compilado do Planalto](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm), obtido em 2026-10-20. Redações tachadas foram omitidas; indicações de revogação, vigência e decisões judiciais foram preservadas. A compilação não dispensa a consulta às regras de transição e de produção de efeitos das emendas.
+CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL DE 1988
 
-> No art. 7º, a EC 141/2026 prevê implementação gradual da jornada semanal (art. 6º) e vigência diferida da alteração do inciso XV (art. 10, I). Consulte as [regras e prazos da emenda](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm); a redação de 40 horas no inciso XIII não significa aplicação imediata desse limite a todos os contratos.
+Emendas Constitucionais
 
-## PREÂMBULO
+Emendas Constitucionais de Revisão
+
+Ato das Disposições Constitucionais Transitórias
+
+Atos decorrentes do disposto no § 3º do art. 5º
+
+ÍNDICE TEMÁTICO
+
+PREÂMBULO
 
 Nós, representantes do povo brasileiro, reunidos em Assembléia Nacional Constituinte para instituir um Estado Democrático, destinado a assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, fundada na harmonia social e comprometida, na ordem interna e internacional, com a solução pacífica das controvérsias, promulgamos, sob a proteção de Deus, a seguinte CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL.
 
-## TÍTULO I — Dos Princípios Fundamentais
+#### TÍTULO I
+
+Dos Princípios Fundamentais
 
 **Art. 1º** A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos:
 
@@ -60,9 +83,13 @@ X - concessão de asilo político.
 
 **Parágrafo único.** A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações.
 
-## TÍTULO II — Dos Direitos e Garantias Fundamentais
+#### TÍTULO II
 
-### CAPÍTULO I — DOS DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS
+Dos Direitos e Garantias Fundamentais
+
+#### CAPÍTULO I
+
+DOS DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS
 
 **Art. 5º** Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
 
@@ -184,6 +211,22 @@ d) prestação social alternativa;
 
 e) suspensão ou interdição de direitos;
 
+XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+a) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+b) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+c) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+d) a imposição de medidas cautelares de natureza patrimonial; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+e) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
 XLVII - não haverá penas:
 
 a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;
@@ -272,6 +315,10 @@ LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razo
 
 LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. (Incluído pela Emenda Constitucional nº 115, de 2022)
 
+LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 **§ 1º** As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
 
 **§ 2º** Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
@@ -280,7 +327,9 @@ LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pess
 
 **§ 4º** O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
-### CAPÍTULO II — DOS DIREITOS SOCIAIS
+#### CAPÍTULO II
+
+DOS DIREITOS SOCIAIS
 
 **Art. 6º** São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição. (Redação dada pela Emenda Constitucional nº 90, de 2015)
 
@@ -396,7 +445,9 @@ VIII - é vedada a dispensa do empregado sindicalizado a partir do registro da c
 
 **Art. 11.** Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.
 
-### CAPÍTULO III — DA NACIONALIDADE
+#### CAPÍTULO III
+
+DA NACIONALIDADE
 
 **Art. 12.** São brasileiros:
 
@@ -452,7 +503,9 @@ b) revogada. (Redação dada pela Emenda Constitucional nº 131, de 2023)
 
 **§ 2º** Os Estados, o Distrito Federal e os Municípios poderão ter símbolos próprios.
 
-### CAPÍTULO IV — DOS DIREITOS POLÍTICOS
+#### CAPÍTULO IV
+
+DOS DIREITOS POLÍTICOS
 
 **Art. 14.** A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, mediante:
 
@@ -514,13 +567,13 @@ II - se contar mais de dez anos de serviço, será agregado pela autoridade supe
 
 **§ 9º** Lei complementar estabelecerá outros casos de inelegibilidade e os prazos de sua cessação, a fim de proteger a probidade administrativa, a moralidade para exercício de mandato considerada vida pregressa do candidato, e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta. (Redação dada pela Emenda Constitucional de Revisão nº 4, de 1994)
 
-**§ 10.** O mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude.
+**§ 10** . O mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude.
 
-**§ 11.** A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
+**§ 11** . A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
 
-**§ 12.** Serão realizadas concomitantemente às eleições municipais as consultas populares sobre questões locais aprovadas pelas Câmaras Municipais e encaminhadas à Justiça Eleitoral até 90 (noventa) dias antes da data das eleições, observados os limites operacionais relativos ao número de quesitos. (Incluído pela Emenda Constitucional nº 111, de 2021)
+**§ 12** . Serão realizadas concomitantemente às eleições municipais as consultas populares sobre questões locais aprovadas pelas Câmaras Municipais e encaminhadas à Justiça Eleitoral até 90 (noventa) dias antes da data das eleições, observados os limites operacionais relativos ao número de quesitos. (Incluído pela Emenda Constitucional nº 111, de 2021)
 
-**§ 13.** As manifestações favoráveis e contrárias às questões submetidas às consultas populares nos termos do § 12 ocorrerão durante as campanhas eleitorais, sem a utilização de propaganda gratuita no rádio e na televisão. (Incluído pela Emenda Constitucional nº 111, de 2021)
+**§ 13** . As manifestações favoráveis e contrárias às questões submetidas às consultas populares nos termos do § 12 ocorrerão durante as campanhas eleitorais, sem a utilização de propaganda gratuita no rádio e na televisão. (Incluído pela Emenda Constitucional nº 111, de 2021)
 
 **Art. 15.** É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de:
 
@@ -530,13 +583,17 @@ II - incapacidade civil absoluta;
 
 III - condenação criminal transitada em julgado, enquanto durarem seus efeitos;
 
+III-A - prisão provisória, durante o período de recolhimento; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 IV - recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;
 
 V - improbidade administrativa, nos termos do art. 37, § 4º.
 
 **Art. 16.** A lei que alterar o processo eleitoral entrará em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência. (Redação dada pela Emenda Constitucional nº 4, de 1993)
 
-### CAPÍTULO V — DOS PARTIDOS POLÍTICOS
+#### CAPÍTULO V
+
+DOS PARTIDOS POLÍTICOS
 
 **Art. 17.** É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo, os direitos fundamentais da pessoa humana e observados os seguintes preceitos: Regulamento
 
@@ -570,9 +627,13 @@ II - tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo 
 
 **§ 9º** Dos recursos oriundos do Fundo Especial de Financiamento de Campanha e do fundo partidário destinados às campanhas eleitorais, os partidos políticos devem, obrigatoriamente, aplicar 30% (trinta por cento) em candidaturas de pessoas pretas e pardas, nas circunscrições que melhor atendam aos interesses e às estratégias partidárias. (Incluído pela Emenda Constitucional nº 133, de 2024)
 
-## TÍTULO III — Da Organização do Estado
+#### TÍTULO III
 
-### CAPÍTULO I — DA ORGANIZAÇÃO POLÍTICO-ADMINISTRATIVA
+Da Organização do Estado
+
+#### CAPÍTULO I
+
+DA ORGANIZAÇÃO POLÍTICO-ADMINISTRATIVA
 
 **Art. 18.** A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição.
 
@@ -592,7 +653,9 @@ II - recusar fé aos documentos públicos;
 
 III - criar distinções entre brasileiros ou preferências entre si.
 
-### CAPÍTULO II — DA UNIÃO
+#### CAPÍTULO II
+
+DA UNIÃO
 
 **Art. 20.** São bens da União:
 
@@ -740,7 +803,7 @@ XX - sistemas de consórcios e sorteios;
 
 XXI - normas gerais de organização, efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões das polícias militares e dos corpos de bombeiros militares; (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-XXII - competência da polícia federal e das polícias rodoviária e ferroviária federais;
+XXII - competência da polícia federal e da polícia rodoviária federal; (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 XXIII - seguridade social;
 
@@ -757,6 +820,8 @@ XXVIII - defesa territorial, defesa aeroespacial, defesa marítima, defesa civil
 XXIX - propaganda comercial.
 
 XXX - proteção e tratamento de dados pessoais. (Incluído pela Emenda Constitucional nº 115, de 2022)
+
+XXXI - normas gerais da atividade de inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)
 
 **Parágrafo único.** Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo.
 
@@ -785,6 +850,12 @@ X - combater as causas da pobreza e os fatores de marginalização, promovendo a
 XI - registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seus territórios;
 
 XII - estabelecer e implantar política de educação para a segurança do trânsito.
+
+XIII - prover os meios necessários à manutenção da segurança pública e da defesa social; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+XIV - instituir os respectivos conselhos de segurança pública e defesa social, órgãos colegiados de caráter permanente e consultivo; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+XV - estabelecer as respectivas políticas e planos de segurança pública e defesa social, ouvidos os conselhos de segurança pública. (Incluído pela Emenda Constitucional nº 142, de 2026)
 
 **Parágrafo único.** Leis complementares fixarão normas para a cooperação entre a União e os Estados, o Distrito Federal e os Municípios, tendo em vista o equilíbrio do desenvolvimento e do bem-estar em âmbito nacional. (Redação dada pela Emenda Constitucional nº 53, de 2006)
 
@@ -822,6 +893,14 @@ XV - proteção à infância e à juventude;
 
 XVI - organização, garantias, direitos e deveres das polícias civis.
 
+XVII - segurança pública e defesa social; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+XVIII - forças-tarefa intergovernamentais e interinstitucionais; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+XIX - organização, competências, integração com os demais órgãos de segurança pública, parâmetros básicos de formação e treinamento continuado, garantias, direitos e deveres das polícias e das guardas municipais; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+XX - organização, garantias, direitos e deveres dos órgãos do sistema socioeducativo. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 **§ 1º** No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais. (Vide Lei nº 13.874, de 2019)
 
 **§ 2º** A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados. (Vide Lei nº 13.874, de 2019)
@@ -830,7 +909,9 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 
 **§ 4º** A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário. (Vide Lei nº 13.874, de 2019)
 
-### CAPÍTULO III — DOS ESTADOS FEDERADOS
+#### CAPÍTULO III
+
+DOS ESTADOS FEDERADOS
 
 **Art. 25.** Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição.
 
@@ -866,7 +947,9 @@ IV - as terras devolutas não compreendidas entre as da União.
 
 **§ 2º** Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado serão fixados por lei de iniciativa da Assembléia Legislativa, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
-### CAPÍTULO IV — Dos Municípios
+#### CAPÍTULO IV
+
+Dos Municípios
 
 **Art. 29.** O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos:
 
@@ -972,9 +1055,9 @@ V - 4% (quatro por cento) para Municípios com população entre 3.000.001 (trê
 
 VI - 3,5% (três inteiros e cinco décimos por cento) para Municípios com população acima de 8.000.001 (oito milhões e um) habitantes. (Incluído pela Emenda Constituição Constitucional nº 58, de 2009)
 
-§ 1o A Câmara Municipal não gastará mais de setenta por cento de sua receita com folha de pagamento, incluído o gasto com o subsídio de seus Vereadores. (Incluído pela Emenda Constitucional nº 25, de 2000)
+**§ 1º** A Câmara Municipal não gastará mais de setenta por cento de sua receita com folha de pagamento, incluído o gasto com o subsídio de seus Vereadores. (Incluído pela Emenda Constitucional nº 25, de 2000)
 
-§ 2o Constitui crime de responsabilidade do Prefeito Municipal: (Incluído pela Emenda Constitucional nº 25, de 2000)
+**§ 2º** Constitui crime de responsabilidade do Prefeito Municipal: (Incluído pela Emenda Constitucional nº 25, de 2000)
 
 I - efetuar repasse que supere os limites definidos neste artigo; (Incluído pela Emenda Constitucional nº 25, de 2000)
 
@@ -982,7 +1065,7 @@ II - não enviar o repasse até o dia vinte de cada mês; ou (Incluído pela Eme
 
 III - enviá-lo a menor em relação à proporção fixada na Lei Orçamentária. (Incluído pela Emenda Constitucional nº 25, de 2000)
 
-§ 3o Constitui crime de responsabilidade do Presidente da Câmara Municipal o desrespeito ao § 1o deste artigo. (Incluído pela Emenda Constitucional nº 25, de 2000)
+**§ 3º** Constitui crime de responsabilidade do Presidente da Câmara Municipal o desrespeito ao § 1º deste artigo. (Incluído pela Emenda Constitucional nº 25, de 2000)
 
 **Art. 30.** Compete aos Municípios:
 
@@ -1014,9 +1097,13 @@ IX - promover a proteção do patrimônio histórico-cultural local, observada a
 
 **§ 4º** É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais.
 
-### CAPÍTULO V — DO DISTRITO FEDERAL E DOS TERRITÓRIOS
+#### CAPÍTULO V
 
-#### Seção I — DO DISTRITO FEDERAL
+DO DISTRITO FEDERAL E DOS TERRITÓRIOS
+
+#### Seção I
+
+DO DISTRITO FEDERAL
 
 **Art. 32.** O Distrito Federal, vedada sua divisão em Municípios, reger- se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição.
 
@@ -1028,7 +1115,9 @@ IX - promover a proteção do patrimônio histórico-cultural local, observada a
 
 **§ 4º** Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar. (Redação dada pela Emenda Constitucional nº 104, de 2019)
 
-#### Seção II — DOS TERRITÓRIOS
+#### Seção II
+
+DOS TERRITÓRIOS
 
 **Art. 33.** A lei disporá sobre a organização administrativa e judiciária dos Territórios.
 
@@ -1038,7 +1127,9 @@ IX - promover a proteção do patrimônio histórico-cultural local, observada a
 
 **§ 3º** Nos Territórios Federais com mais de cem mil habitantes, além do Governador nomeado na forma desta Constituição, haverá órgãos judiciários de primeira e segunda instância, membros do Ministério Público e defensores públicos federais; a lei disporá sobre as eleições para a Câmara Territorial e sua competência deliberativa.
 
-### CAPÍTULO VI — DA INTERVENÇÃO
+#### CAPÍTULO VI
+
+DA INTERVENÇÃO
 
 **Art. 34.** A União não intervirá nos Estados nem no Distrito Federal, exceto para:
 
@@ -1098,9 +1189,13 @@ IV - (Revogado pela Emenda Constitucional nº 45, de 2004)
 
 **§ 4º** Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes voltarão, salvo impedimento legal.
 
-### CAPÍTULO VII — DA ADMINISTRAÇÃO PÚBLICA
+#### CAPÍTULO VII
 
-#### Seção I — DISPOSIÇÕES GERAIS
+DA ADMINISTRAÇÃO PÚBLICA
+
+#### Seção I
+
+DISPOSIÇÕES GERAIS
 
 **Art. 37.** A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte: (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
@@ -1184,19 +1279,19 @@ III - a remuneração do pessoal. (Incluído pela Emenda Constitucional nº 19, 
 
 **§ 9º** O disposto no inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
-**§ 10.** É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração. (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 20, de 1998)
+**§ 10** . É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração. (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 20, de 1998)
 
-**§ 11.** Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos. (Redação dada pela Emenda Constitucional nº 135, de 2024)
+**§ 11** . Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos. (Redação dada pela Emenda Constitucional nº 135, de 2024)
 
-**§ 12.** Para os fins do disposto no inciso XI do caput deste artigo, fica facultado aos Estados e ao Distrito Federal fixar, em seu âmbito, mediante emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio mensal dos Desembargadores do respectivo Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos Deputados Estaduais e Distritais e dos Vereadores. (Incluído pela Emenda Constitucional nº 47, de 2005)
+**§ 12** . Para os fins do disposto no inciso XI do caput deste artigo, fica facultado aos Estados e ao Distrito Federal fixar, em seu âmbito, mediante emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio mensal dos Desembargadores do respectivo Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos Deputados Estaduais e Distritais e dos Vereadores. (Incluído pela Emenda Constitucional nº 47, de 2005)
 
-**§ 13.** O servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, mantida a remuneração do cargo de origem. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 13** . O servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, mantida a remuneração do cargo de origem. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 14.** A aposentadoria concedida com a utilização de tempo de contribuição decorrente de cargo, emprego ou função pública, inclusive do Regime Geral de Previdência Social, acarretará o rompimento do vínculo que gerou o referido tempo de contribuição. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 14** . A aposentadoria concedida com a utilização de tempo de contribuição decorrente de cargo, emprego ou função pública, inclusive do Regime Geral de Previdência Social, acarretará o rompimento do vínculo que gerou o referido tempo de contribuição. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 15.** É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 15** . É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 16.** Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. (Incluído pela Emenda Constitucional nº 109, de 2021)
+**§ 16** . Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. (Incluído pela Emenda Constitucional nº 109, de 2021)
 
 **Art. 38.** Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições: (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
@@ -1210,7 +1305,9 @@ IV - em qualquer caso que exija o afastamento para o exercício de mandato eleti
 
 V - na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-#### Seção II — DOS SERVIDORES PÚBLICOS
+#### Seção II
+
+DOS SERVIDORES PÚBLICOS
 
 (Redação dada pela Emenda Constitucional nº 18, de 1998)
 
@@ -1256,19 +1353,19 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 **§ 4º** É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 4º-A, 4º-B, 4º-C, 5º e 5º-A deste artigo. (Redação dada pela Emenda Constitucional nº 140, de 2026)
 
-**§ 4º-A.** Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 4º** -A. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 4º-B.** Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso IV do caput do art. 51, o inciso XIII do caput do art. 52 e os incisos I a IV do caput do art. 144. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 4º** -B. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso IV do caput do art. 51, o inciso XIII do caput do art. 52 e os incisos I a IV do caput do art. 144. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 4º-C.** Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 4º** -C. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 **§ 5º** Os ocupantes do cargo de professor terão idade mínima reduzida em 5 (cinco) anos em relação às idades decorrentes da aplicação do disposto no inciso III do § 1º, desde que comprovem tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 5º-A.** O requisito de idade a que se refere o inciso III do § 1º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)
+**§ 5º** -A. O requisito de idade a que se refere o inciso III do § 1º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)
 
 **§ 6º** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 7º** Observado o disposto no § 2º do art. 201, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei do respectivo ente federativo, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou em razão da função. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 7º** Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela. (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 **§ 8º** É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei. (Redação dada pela Emenda Constitucional nº 41, 19.12.2003)
 
@@ -1278,27 +1375,27 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 **§ 11** - Aplica-se o limite fixado no art. 37, XI, à soma total dos proventos de inatividade, inclusive quando decorrentes da acumulação de cargos ou empregos públicos, bem como de outras atividades sujeitas a contribuição para o regime geral de previdência social, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma desta Constituição, cargo em comissão declarado em lei de livre nomeação e exoneração, e de cargo eletivo. (Incluído pela Emenda Constitucional nº 20, de 15/12/98)
 
-**§ 12.** Além do disposto neste artigo, serão observados, em regime próprio de previdência social, no que couber, os requisitos e critérios fixados para o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 12** . Além do disposto neste artigo, serão observados, em regime próprio de previdência social, no que couber, os requisitos e critérios fixados para o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 13.** Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 13** . Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 14.** A União, os Estados, o Distrito Federal e os Municípios instituirão, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime Geral de Previdência Social para o valor das aposentadorias e das pensões em regime próprio de previdência social, ressalvado o disposto no § 16. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 14** . A União, os Estados, o Distrito Federal e os Municípios instituirão, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime Geral de Previdência Social para o valor das aposentadorias e das pensões em regime próprio de previdência social, ressalvado o disposto no § 16. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 15.** O regime de previdência complementar de que trata o § 14 oferecerá plano de benefícios somente na modalidade contribuição definida, observará o disposto no art. 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 15** . O regime de previdência complementar de que trata o § 14 oferecerá plano de benefícios somente na modalidade contribuição definida, observará o disposto no art. 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
 **§ 16** - Somente mediante sua prévia e expressa opção, o disposto nos §§ 14 e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar. (Incluído pela Emenda Constitucional nº 20, de 15/12/98)
 
-**§ 17.** Todos os valores de remuneração considerados para o cálculo do benefício previsto no § 3° serão devidamente atualizados, na forma da lei. (Incluído pela Emenda Constitucional nº 41, 19.12.2003)
+**§ 17** . Todos os valores de remuneração considerados para o cálculo do benefício previsto no § 3° serão devidamente atualizados, na forma da lei. (Incluído pela Emenda Constitucional nº 41, 19.12.2003)
 
-**§ 18.** Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, com percentual igual ao estabelecido para os servidores titulares de cargos efetivos. (Incluído pela Emenda Constitucional nº 41, 19.12.2003) (Vide ADIN 3133) (Vide ADIN 3143) (Vide ADIN 3184)
+**§ 18** . Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, com percentual igual ao estabelecido para os servidores titulares de cargos efetivos. (Incluído pela Emenda Constitucional nº 41, 19.12.2003) (Vide ADIN 3133) (Vide ADIN 3143) (Vide ADIN 3184)
 
-**§ 19.** Observados critérios a serem estabelecidos em lei do respectivo ente federativo, o servidor titular de cargo efetivo que tenha completado as exigências para a aposentadoria voluntária e que opte por permanecer em atividade poderá fazer jus a um abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 19** . Observados critérios a serem estabelecidos em lei do respectivo ente federativo, o servidor titular de cargo efetivo que tenha completado as exigências para a aposentadoria voluntária e que opte por permanecer em atividade poderá fazer jus a um abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 20.** É vedada a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar de que trata o § 22. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 20** . É vedada a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar de que trata o § 22. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 21.** (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 21** . (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 22.** Vedada a instituição de novos regimes próprios de previdência social, lei complementar federal estabelecerá, para os que já existam, normas gerais de organização, de funcionamento e de responsabilidade em sua gestão, dispondo, entre outros aspectos, sobre: (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 22** . Vedada a instituição de novos regimes próprios de previdência social, lei complementar federal estabelecerá, para os que já existam, normas gerais de organização, de funcionamento e de responsabilidade em sua gestão, dispondo, entre outros aspectos, sobre: (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 I - requisitos para sua extinção e consequente migração para o Regime Geral de Previdência Social; (Incluído pela Emenda Constitucional nº 103, de 2019)
 
@@ -1336,7 +1433,9 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 
 **§ 4º** Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
-#### Seção III — DOS MILITARES DOS ESTADOS, DO DISTRITO FEDERAL E DOS TERRITÓRIOS
+#### Seção III
+
+DOS MILITARES DOS ESTADOS, DO DISTRITO FEDERAL E DOS TERRITÓRIOS
 
 (Redação dada pela Emenda Constitucional nº 18, de 1998)
 
@@ -1348,7 +1447,9 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 
 **§ 3º** Aplica-se aos militares dos Estados, do Distrito Federal e dos Territórios o disposto no art. 37, inciso XVI, com prevalência da atividade militar. (Incluído pela Emenda Constitucional nº 101, de 2019)
 
-#### Seção IV — DAS REGIÕES
+#### Seção IV
+
+DAS REGIÕES
 
 **Art. 43.** Para efeitos administrativos, a União poderá articular sua ação em um mesmo complexo geoeconômico e social, visando a seu desenvolvimento e à redução das desigualdades regionais.
 
@@ -1372,13 +1473,19 @@ IV - prioridade para o aproveitamento econômico e social dos rios e das massas 
 
 **§ 4º** Sempre que possível, a concessão dos incentivos regionais a que se refere o § 2º, III, considerará critérios de sustentabilidade ambiental e redução das emissões de carbono. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-## TÍTULO IV — DA ORGANIZAÇÃO DOS PODERES
+#### TÍTULO IV
+
+DA ORGANIZAÇÃO DOS PODERES
 
 (Redação dada pela Emenda Constitucional nº 80, de 2014)
 
-### CAPÍTULO I — DO PODER LEGISLATIVO
+#### CAPÍTULO I
 
-#### Seção I — DO CONGRESSO NACIONAL
+DO PODER LEGISLATIVO
+
+#### Seção I
+
+DO CONGRESSO NACIONAL
 
 **Art. 44.** O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal.
 
@@ -1400,7 +1507,9 @@ IV - prioridade para o aproveitamento econômico e social dos rios e das massas 
 
 **Art. 47.** Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
-#### Seção II — DAS ATRIBUIÇÕES DO CONGRESSO NACIONAL
+#### Seção II
+
+DAS ATRIBUIÇÕES DO CONGRESSO NACIONAL
 
 **Art. 48.** Cabe ao Congresso Nacional, com a sanção do Presidente da República, não exigida esta para o especificado nos arts. 49, 51 e 52, dispor sobre todas as matérias de competência da União, especialmente sobre:
 
@@ -1446,6 +1555,8 @@ IV - aprovar o estado de defesa e a intervenção federal, autorizar o estado de
 
 V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
 
+V-A - sustar os atos normativos do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público que exorbitem do poder regulamentar em matéria de segurança pública, de direito penal, de direito processual penal e de direito penitenciário; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 VI - mudar temporariamente sua sede;
 
 VII - fixar idêntico subsídio para os Deputados Federais e os Senadores, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I; (Redação dada pela Emenda Constitucional nº 19, de 1998)
@@ -1455,6 +1566,8 @@ VIII - fixar os subsídios do Presidente e do Vice-Presidente da República e do
 IX - julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;
 
 X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;
+
+X-A - fiscalizar e controlar a atividade de inteligência; (Incluído pela Emenda Constitucional nº 142, de 2026)
 
 XI - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes;
 
@@ -1478,7 +1591,9 @@ XVIII - decretar o estado de calamidade pública de âmbito nacional previsto no
 
 **§ 2º** As Mesas da Câmara dos Deputados e do Senado Federal poderão encaminhar pedidos escritos de informações a Ministros de Estado ou a qualquer das pessoas referidas no caput deste artigo, importando em crime de responsabilidade a recusa, ou o não - atendimento, no prazo de trinta dias, bem como a prestação de informações falsas. (Redação dada pela Emenda Constitucional de Revisão nº 2, de 1994)
 
-#### Seção III — DA CÂMARA DOS DEPUTADOS
+#### Seção III
+
+DA CÂMARA DOS DEPUTADOS
 
 **Art. 51.** Compete privativamente à Câmara dos Deputados:
 
@@ -1492,7 +1607,9 @@ IV – dispor sobre sua organização, funcionamento, polícia, criação, trans
 
 V - eleger membros do Conselho da República, nos termos do art. 89, VII.
 
-#### Seção IV — DO SENADO FEDERAL
+#### Seção IV
+
+DO SENADO FEDERAL
 
 **Art. 52.** Compete privativamente ao Senado Federal:
 
@@ -1540,7 +1657,9 @@ XV - avaliar periodicamente a funcionalidade do Sistema Tributário Nacional, em
 
 **Parágrafo único.** Nos casos previstos nos incisos I e II, funcionará como Presidente o do Supremo Tribunal Federal, limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.
 
-#### Seção V — DOS DEPUTADOS E DOS SENADORES
+#### Seção V
+
+DOS DEPUTADOS E DOS SENADORES
 
 **Art. 53.** Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. (Redação dada pela Emenda Constitucional nº 35, de 2001)
 
@@ -1612,7 +1731,9 @@ II - licenciado pela respectiva Casa por motivo de doença, ou para tratar, sem 
 
 **§ 3º** Na hipótese do inciso I, o Deputado ou Senador poderá optar pela remuneração do mandato.
 
-#### Seção VI — DAS REUNIÕES
+#### Seção VI
+
+DAS REUNIÕES
 
 **Art. 57.** O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. (Redação dada pela Emenda Constitucional nº 50, de 2006)
 
@@ -1644,7 +1765,9 @@ II - pelo Presidente da República, pelos Presidentes da Câmara dos Deputados e
 
 **§ 8º** Havendo medidas provisórias em vigor na data de convocação extraordinária do Congresso Nacional, serão elas automaticamente incluídas na pauta da convocação. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
-#### Seção VII — DAS COMISSÕES
+#### Seção VII
+
+DAS COMISSÕES
 
 **Art. 58.** O Congresso Nacional e suas Casas terão comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.
 
@@ -1668,9 +1791,13 @@ VI - apreciar programas de obras, planos nacionais, regionais e setoriais de des
 
 **§ 4º** Durante o recesso, haverá uma Comissão representativa do Congresso Nacional, eleita por suas Casas na última sessão ordinária do período legislativo, com atribuições definidas no regimento comum, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação partidária.
 
-#### Seção VIII — DO PROCESSO LEGISLATIVO
+#### Seção VIII
 
-##### Subseção I — Disposição Geral
+DO PROCESSO LEGISLATIVO
+
+#### Subseção I
+
+Disposição Geral
 
 **Art. 59.** O processo legislativo compreende a elaboração de:
 
@@ -1690,7 +1817,9 @@ VII - resoluções.
 
 **Parágrafo único.** Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
 
-##### Subseção II — Da Emenda à Constituição
+#### Subseção II
+
+Da Emenda à Constituição
 
 **Art. 60.** A Constituição poderá ser emendada mediante proposta:
 
@@ -1718,7 +1847,9 @@ IV - os direitos e garantias individuais.
 
 **§ 5º** A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
 
-##### Subseção III — Das Leis
+#### Subseção III
+
+Das Leis
 
 **Art. 61.** A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos nesta Constituição.
 
@@ -1778,11 +1909,11 @@ IV – já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pen
 
 **§ 9º** Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
-**§ 10.** É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo. (Incluído pela Emenda Constitucional nº 32, de 2001)
+**§ 10** . É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
-**§ 11.** Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas. (Incluído pela Emenda Constitucional nº 32, de 2001)
+**§ 11** . Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
-**§ 12.** Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto. (Incluído pela Emenda Constitucional nº 32, de 2001)
+**§ 12** . Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
 **Art. 63.** Não será admitido aumento da despesa prevista:
 
@@ -1838,7 +1969,9 @@ III - planos plurianuais, diretrizes orçamentárias e orçamentos.
 
 **Art. 69.** As leis complementares serão aprovadas por maioria absoluta.
 
-#### Seção IX — DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA E ORÇAMENTÁRIA
+#### Seção IX
+
+DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA E ORÇAMENTÁRIA
 
 **Art. 70.** A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
 
@@ -1922,9 +2055,13 @@ IV - apoiar o controle externo no exercício de sua missão institucional.
 
 **Parágrafo único.** As Constituições estaduais disporão sobre os Tribunais de Contas respectivos, que serão integrados por sete Conselheiros.
 
-### CAPÍTULO II — DO PODER EXECUTIVO
+#### CAPÍTULO II
 
-#### Seção I — DO PRESIDENTE E DO VICE-PRESIDENTE DA REPÚBLICA
+DO PODER EXECUTIVO
+
+#### Seção I
+
+DO PRESIDENTE E DO VICE-PRESIDENTE DA REPÚBLICA
 
 **Art. 76.** O Poder Executivo é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado.
 
@@ -1960,7 +2097,9 @@ IV - apoiar o controle externo no exercício de sua missão institucional.
 
 **Art. 83.** O Presidente e o Vice-Presidente da República não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo.
 
-#### Seção II — Das Atribuições do Presidente da República
+#### Seção II
+
+Das Atribuições do Presidente da República
 
 **Art. 84.** Compete privativamente ao Presidente da República:
 
@@ -2024,9 +2163,13 @@ XXVII - exercer outras atribuições previstas nesta Constituição.
 
 XXVIII - propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição. (Incluído pela Emenda Constitucional nº 109, de 2021)
 
+XXIX - fixar a Política Nacional de Inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 **Parágrafo único.** O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
 
-#### Seção III — Da Responsabilidade do Presidente da República
+#### Seção III
+
+Da Responsabilidade do Presidente da República
 
 **Art. 85.** São crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição Federal e, especialmente, contra:
 
@@ -2060,7 +2203,9 @@ II - nos crimes de responsabilidade, após a instauração do processo pelo Sena
 
 **§ 4º** O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
 
-#### Seção IV — DOS MINISTROS DE ESTADO
+#### Seção IV
+
+DOS MINISTROS DE ESTADO
 
 **Art. 87.** Os Ministros de Estado serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos.
 
@@ -2076,9 +2221,13 @@ IV - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou 
 
 **Art. 88.** A lei disporá sobre a criação e extinção de Ministérios e órgãos da administração pública. (Redação dada pela Emenda Constitucional nº 32, de 2001)
 
-#### Seção V — DO CONSELHO DA REPÚBLICA E DO CONSELHO DE DEFESA NACIONAL
+#### Seção V
 
-##### Subseção I — Do Conselho da República
+DO CONSELHO DA REPÚBLICA E DO CONSELHO DE DEFESA NACIONAL
+
+#### Subseção I
+
+Do Conselho da República
 
 **Art. 89.** O Conselho da República é órgão superior de consulta do Presidente da República, e dele participam:
 
@@ -2106,7 +2255,9 @@ II - as questões relevantes para a estabilidade das instituições democrática
 
 **§ 2º** A lei regulará a organização e o funcionamento do Conselho da República. (Vide Lei nº 8.041, de 1990)
 
-##### Subseção II — Do Conselho de Defesa Nacional
+#### Subseção II
+
+Do Conselho de Defesa Nacional
 
 **Art. 91.** O Conselho de Defesa Nacional é órgão de consulta do Presidente da República nos assuntos relacionados com a soberania nacional e a defesa do Estado democrático, e dele participam como membros natos:
 
@@ -2138,9 +2289,13 @@ IV - estudar, propor e acompanhar o desenvolvimento de iniciativas necessárias 
 
 **§ 2º** A lei regulará a organização e o funcionamento do Conselho de Defesa Nacional. (Vide Lei nº 8.183, de 1991)
 
-### CAPÍTULO III — DO PODER JUDICIÁRIO
+#### CAPÍTULO III
 
-#### Seção I — DISPOSIÇÕES GERAIS
+DO PODER JUDICIÁRIO
+
+#### Seção I
+
+DISPOSIÇÕES GERAIS
 
 **Art. 92.** São órgãos do Poder Judiciário:
 
@@ -2314,9 +2469,9 @@ II - no âmbito dos Estados e no do Distrito Federal e Territórios, aos Preside
 
 **§ 9º** Sem que haja interrupção no pagamento do precatório e mediante comunicação da Fazenda Pública ao Tribunal, o valor correspondente aos eventuais débitos inscritos em dívida ativa contra o credor do requisitório e seus substituídos deverá ser depositado à conta do juízo responsável pela ação de cobrança, que decidirá pelo seu destino definitivo. (Redação dada pela Emenda Constitucional nº 113, de 2021) (Vide ADI 7047) (Vide ADI 7064)
 
-**§ 10.** Antes da expedição dos precatórios, o Tribunal solicitará à Fazenda Pública devedora, para resposta em até 30 (trinta) dias, sob pena de perda do direito de abatimento, informação sobre os débitos que preencham as condições estabelecidas no § 9º, para os fins nele previstos. (Incluído pela Emenda Constitucional nº 62, de 2009). (Vide ADI 4425)
+**§ 10** . Antes da expedição dos precatórios, o Tribunal solicitará à Fazenda Pública devedora, para resposta em até 30 (trinta) dias, sob pena de perda do direito de abatimento, informação sobre os débitos que preencham as condições estabelecidas no § 9º, para os fins nele previstos. (Incluído pela Emenda Constitucional nº 62, de 2009). (Vide ADI 4425)
 
-**§ 11.** É facultada ao credor, conforme estabelecido em lei do ente federativo devedor, , a oferta de créditos líquidos e certos que originalmente lhe são próprios ou adquiridos de terceiros reconhecidos pelo ente federativo ou por decisão judicial transitada em julgado para: (Redação dada pela Emenda Constitucional nº 113, de 2021) (Vide ADI 7047) (Vide ADI 7064)
+**§ 11** . É facultada ao credor, conforme estabelecido em lei do ente federativo devedor, , a oferta de créditos líquidos e certos que originalmente lhe são próprios ou adquiridos de terceiros reconhecidos pelo ente federativo ou por decisão judicial transitada em julgado para: (Redação dada pela Emenda Constitucional nº 113, de 2021) (Vide ADI 7047) (Vide ADI 7064)
 
 I - quitação de débitos parcelados ou débitos inscritos em dívida ativa do ente federativo devedor, inclusive em transação resolutiva de litígio, e, subsidiariamente, débitos com a administração autárquica e fundacional do mesmo ente; (Incluído pela Emenda Constitucional nº 113, de 2021)
 
@@ -2328,19 +2483,19 @@ IV - aquisição, inclusive minoritária, de participação societária, disponi
 
 V - compra de direitos, disponibilizados para cessão, do respectivo ente federativo, inclusive, no caso da União, da antecipação de valores a serem recebidos a título do excedente em óleo em contratos de partilha de petróleo. (Incluído pela Emenda Constitucional nº 113, de 2021)
 
-**§ 12.** A partir da promulgação desta Emenda Constitucional, a atualização de valores de requisitórios, após sua expedição, até o efetivo pagamento, independentemente de sua natureza, será feita pelo índice oficial de remuneração básica da caderneta de poupança, e, para fins de compensação da mora, incidirão juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança, ficando excluída a incidência de juros compensatórios. (Incluído pela Emenda Constitucional nº 62, de 2009). (Vide ADI 4425)
+**§ 12** . A partir da promulgação desta Emenda Constitucional, a atualização de valores de requisitórios, após sua expedição, até o efetivo pagamento, independentemente de sua natureza, será feita pelo índice oficial de remuneração básica da caderneta de poupança, e, para fins de compensação da mora, incidirão juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança, ficando excluída a incidência de juros compensatórios. (Incluído pela Emenda Constitucional nº 62, de 2009). (Vide ADI 4425)
 
-**§ 13.** O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º. (Incluído pela Emenda Constitucional nº 62, de 2009).
+**§ 13** . O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º. (Incluído pela Emenda Constitucional nº 62, de 2009).
 
-**§ 14.** A cessão de precatórios, observado o disposto no § 9º deste artigo, somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de origem e ao ente federativo devedor. (Redação dada pela Emenda Constitucional nº 113, de 2021)
+**§ 14** . A cessão de precatórios, observado o disposto no § 9º deste artigo, somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de origem e ao ente federativo devedor. (Redação dada pela Emenda Constitucional nº 113, de 2021)
 
-**§ 15.** Sem prejuízo do disposto neste artigo, lei complementar a esta Constituição Federal poderá estabelecer regime especial para pagamento de crédito de precatórios de Estados, Distrito Federal e Municípios, dispondo sobre vinculações à receita corrente líquida e forma e prazo de liquidação. (Incluído pela Emenda Constitucional nº 62, de 2009).
+**§ 15** . Sem prejuízo do disposto neste artigo, lei complementar a esta Constituição Federal poderá estabelecer regime especial para pagamento de crédito de precatórios de Estados, Distrito Federal e Municípios, dispondo sobre vinculações à receita corrente líquida e forma e prazo de liquidação. (Incluído pela Emenda Constitucional nº 62, de 2009).
 
-**§ 16.** A seu critério exclusivo e na forma de lei, a União poderá assumir débitos, oriundos de precatórios, de Estados, Distrito Federal e Municípios, refinanciando-os diretamente. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 16** . A seu critério exclusivo e na forma de lei, a União poderá assumir débitos, oriundos de precatórios, de Estados, Distrito Federal e Municípios, refinanciando-os diretamente. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 17.** A União, os Estados, o Distrito Federal e os Municípios aferirão mensalmente, em base anual, o comprometimento de suas respectivas receitas correntes líquidas com o pagamento de precatórios e obrigações de pequeno valor. (Incluído pela Emenda Constitucional nº 94, de 2016)
+**§ 17** . A União, os Estados, o Distrito Federal e os Municípios aferirão mensalmente, em base anual, o comprometimento de suas respectivas receitas correntes líquidas com o pagamento de precatórios e obrigações de pequeno valor. (Incluído pela Emenda Constitucional nº 94, de 2016)
 
-**§ 18.** Entende-se como receita corrente líquida, para os fins de que trata o § 17, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, de transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo segundo mês imediatamente anterior ao de referência e os 11 (onze) meses precedentes, excluídas as duplicidades, e deduzidas: (Incluído pela Emenda Constitucional nº 94, de 2016)
+**§ 18** . Entende-se como receita corrente líquida, para os fins de que trata o § 17, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, de transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo segundo mês imediatamente anterior ao de referência e os 11 (onze) meses precedentes, excluídas as duplicidades, e deduzidas: (Incluído pela Emenda Constitucional nº 94, de 2016)
 
 I - na União, as parcelas entregues aos Estados, ao Distrito Federal e aos Municípios por determinação constitucional; (Incluído pela Emenda Constitucional nº 94, de 2016)
 
@@ -2348,13 +2503,13 @@ II - nos Estados, as parcelas entregues aos Municípios por determinação const
 
 III - na União, nos Estados, no Distrito Federal e nos Municípios, a contribuição dos servidores para custeio de seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira referida no § 9º do art. 201 da Constituição Federal. (Incluído pela Emenda Constitucional nº 94, de 2016)
 
-**§ 19.** Caso o montante total de débitos decorrentes de condenações judiciais em precatórios e obrigações de pequeno valor, em período de 12 (doze) meses, ultrapasse a média do comprometimento percentual da receita corrente líquida nos 5 (cinco) anos imediatamente anteriores, a parcela que exceder esse percentual poderá ser financiada, excetuada dos limites de endividamento de que tratam os incisos VI e VII do art. 52 da Constituição Federal e de quaisquer outros limites de endividamento previstos, não se aplicando a esse financiamento a vedação de vinculação de receita prevista no inciso IV do art. 167 da Constituição Federal. (Incluído pela Emenda Constitucional nº 94, de 2016)
+**§ 19** . Caso o montante total de débitos decorrentes de condenações judiciais em precatórios e obrigações de pequeno valor, em período de 12 (doze) meses, ultrapasse a média do comprometimento percentual da receita corrente líquida nos 5 (cinco) anos imediatamente anteriores, a parcela que exceder esse percentual poderá ser financiada, excetuada dos limites de endividamento de que tratam os incisos VI e VII do art. 52 da Constituição Federal e de quaisquer outros limites de endividamento previstos, não se aplicando a esse financiamento a vedação de vinculação de receita prevista no inciso IV do art. 167 da Constituição Federal. (Incluído pela Emenda Constitucional nº 94, de 2016)
 
-**§ 19-A.** A União fica autorizada a instituir linha de crédito especial, por intermédio de instituições financeiras estatais federais, destinada exclusivamente à quitação dos precatórios referidos no § 19 deste artigo, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 19** -A. A União fica autorizada a instituir linha de crédito especial, por intermédio de instituições financeiras estatais federais, destinada exclusivamente à quitação dos precatórios referidos no § 19 deste artigo, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 20.** Caso haja precatório com valor superior a 15% (quinze por cento) do montante dos precatórios apresentados nos termos do § 5º deste artigo, 15% (quinze por cento) do valor deste precatório serão pagos até o final do exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes, acrescidas de juros de mora e correção monetária, ou mediante acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima de 40% (quarenta por cento) do valor do crédito atualizado, desde que em relação ao crédito não penda recurso ou defesa judicial e que sejam observados os requisitos definidos na regulamentação editada pelo ente federado. (Incluído pela Emenda Constitucional nº 94, de 2016)
+**§ 20** . Caso haja precatório com valor superior a 15% (quinze por cento) do montante dos precatórios apresentados nos termos do § 5º deste artigo, 15% (quinze por cento) do valor deste precatório serão pagos até o final do exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes, acrescidas de juros de mora e correção monetária, ou mediante acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima de 40% (quarenta por cento) do valor do crédito atualizado, desde que em relação ao crédito não penda recurso ou defesa judicial e que sejam observados os requisitos definidos na regulamentação editada pelo ente federado. (Incluído pela Emenda Constitucional nº 94, de 2016)
 
-**§ 21.** Ficam a União e os demais entes federativos, nos montantes que lhes são próprios, desde que aceito por ambas as partes, autorizados a utilizar valores objeto de sentenças transitadas em julgado devidos a pessoa jurídica de direito público para amortizar dívidas, vencidas ou vincendas: (Incluído pela Emenda Constitucional nº 113, de 2021)
+**§ 21** . Ficam a União e os demais entes federativos, nos montantes que lhes são próprios, desde que aceito por ambas as partes, autorizados a utilizar valores objeto de sentenças transitadas em julgado devidos a pessoa jurídica de direito público para amortizar dívidas, vencidas ou vincendas: (Incluído pela Emenda Constitucional nº 113, de 2021)
 
 I - nos contratos de refinanciamento cujos créditos sejam detidos pelo ente federativo que figure como devedor na sentença de que trata o caput deste artigo; (Incluído pela Emenda Constitucional nº 113, de 2021)
 
@@ -2364,13 +2519,13 @@ III - nos parcelamentos de tributos ou de contribuições sociais; e (Incluído 
 
 IV - nas obrigações decorrentes do descumprimento de prestação de contas ou de desvio de recursos. (Incluído pela Emenda Constitucional nº 113, de 2021)
 
-**§ 22.** A amortização de que trata o § 21 deste artigo: (Incluído pela Emenda Constitucional nº 113, de 2021)
+**§ 22** . A amortização de que trata o § 21 deste artigo: (Incluído pela Emenda Constitucional nº 113, de 2021)
 
 I - nas obrigações vencidas, será imputada primeiramente às parcelas mais antigas; (Incluído pela Emenda Constitucional nº 113, de 2021)
 
 II - nas obrigações vincendas, reduzirá uniformemente o valor de cada parcela devida, mantida a duração original do respectivo contrato ou parcelamento. (Incluído pela Emenda Constitucional nº 113, de 2021)
 
-**§ 23.** Os pagamentos de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios, relativos às suas administrações diretas e indiretas, estão limitados, observado o disposto nos §§ 24, 25, 26 e 28 deste artigo, a: (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 23** . Os pagamentos de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios, relativos às suas administrações diretas e indiretas, estão limitados, observado o disposto nos §§ 24, 25, 26 e 28 deste artigo, a: (Incluído pela Emenda Constitucional nº 136, de 2025)
 
 I - 1% (um por cento) da receita corrente líquida apurada no exercício financeiro anterior, para os entes federativos que não possuam estoque e para os entes federativos cujo estoque de precatórios em mora, atualizados monetariamente e acrescidos de juros moratórios, em 1º de janeiro, não superar 15% (quinze por cento) desse valor; (Incluído pela Emenda Constitucional nº 136, de 2025)
 
@@ -2390,13 +2545,13 @@ VIII - 4,5% (quatro inteiros e cinco décimos por cento) da receita corrente lí
 
 IX - 5% (cinco por cento) da receita corrente líquida apurada no exercício financeiro anterior, se o estoque de precatórios em mora, atualizados monetariamente e acrescidos de juros moratórios, em 1º de janeiro, for superior a 85% (oitenta e cinco por cento) desse valor. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 24.** Os limites percentuais fixados nos incisos I a IX do § 23 deste artigo deverão ser majorados, de forma fixa para o decênio seguinte, em 0,5 (cinco décimos) ponto percentual sobre a receita corrente líquida apurada no exercício financeiro imediatamente anterior, a partir de 1º de janeiro de 2036, e a cada período subsequente de 10 (dez) anos, caso seja verificada a existência de estoque de precatórios em mora. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 24** . Os limites percentuais fixados nos incisos I a IX do § 23 deste artigo deverão ser majorados, de forma fixa para o decênio seguinte, em 0,5 (cinco décimos) ponto percentual sobre a receita corrente líquida apurada no exercício financeiro imediatamente anterior, a partir de 1º de janeiro de 2036, e a cada período subsequente de 10 (dez) anos, caso seja verificada a existência de estoque de precatórios em mora. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 25.** Toda medida efetiva de redução de estoque de precatórios promovida pelos Estados, pelo Distrito Federal e pelos Municípios deverá ser contabilizada para fins de apuração do cumprimento do respectivo plano anual de pagamento de precatórios. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 25** . Toda medida efetiva de redução de estoque de precatórios promovida pelos Estados, pelo Distrito Federal e pelos Municípios deverá ser contabilizada para fins de apuração do cumprimento do respectivo plano anual de pagamento de precatórios. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 26.** Os pagamentos de precatórios realizados nos termos dos §§ 11 e 21 deste artigo não são considerados para aplicação dos limites de que trata o § 23 deste artigo. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 26** . Os pagamentos de precatórios realizados nos termos dos §§ 11 e 21 deste artigo não são considerados para aplicação dos limites de que trata o § 23 deste artigo. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 27.** Se os recursos destinados aos pagamentos de precatórios dos Estados, do Distrito Federal e dos Municípios, observados os limites do § 23 deste artigo, não forem tempestivamente liberados, no todo ou em parte: (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 27** . Se os recursos destinados aos pagamentos de precatórios dos Estados, do Distrito Federal e dos Municípios, observados os limites do § 23 deste artigo, não forem tempestivamente liberados, no todo ou em parte: (Incluído pela Emenda Constitucional nº 136, de 2025)
 
 I - os limites de que trata o § 23 deste artigo serão suspensos; (Incluído pela Emenda Constitucional nº 136, de 2025)
 
@@ -2406,13 +2561,15 @@ III - o Governador do Estado ou do Distrito Federal ou o Prefeito do Município 
 
 IV - o Estado, o Distrito Federal ou o Município ficará impedido de receber transferências voluntárias, enquanto perdurar a omissão. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 28.** Os Estados, o Distrito Federal e os Municípios, mediante dotação orçamentária específica, poderão efetuar pagamentos de precatórios que superem os limites previstos no § 23 deste artigo. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 28** . Os Estados, o Distrito Federal e os Municípios, mediante dotação orçamentária específica, poderão efetuar pagamentos de precatórios que superem os limites previstos no § 23 deste artigo. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 29.** É facultado ao credor de precatório dos Estados, do Distrito Federal e dos Municípios que não tenha sido pago em razão do disposto nos §§ 20 ou 23 deste artigo, sem prejuízo dos procedimentos previstos nos §§ 9º e 21 deste artigo, optar pelo recebimento, mediante acordos diretos perante Juízos Auxiliares de Conciliação de Pagamento de Condenações Judiciais contra a Fazenda Pública estadual, municipal ou do Distrito Federal, em parcela única, até o final do exercício seguinte, com renúncia de parcela do valor desse crédito. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 29** . É facultado ao credor de precatório dos Estados, do Distrito Federal e dos Municípios que não tenha sido pago em razão do disposto nos §§ 20 ou 23 deste artigo, sem prejuízo dos procedimentos previstos nos §§ 9º e 21 deste artigo, optar pelo recebimento, mediante acordos diretos perante Juízos Auxiliares de Conciliação de Pagamento de Condenações Judiciais contra a Fazenda Pública estadual, municipal ou do Distrito Federal, em parcela única, até o final do exercício seguinte, com renúncia de parcela do valor desse crédito. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 30.** Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder Judiciário destinadas ao pagamento de precatórios deverão ser imediatamente excluídos do estoque da dívida para fins de apuração do saldo devedor, vedada a incidência de juros, de correção monetária ou de quaisquer acréscimos legais sobre esses valores após sua transferência. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 30** . Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder Judiciário destinadas ao pagamento de precatórios deverão ser imediatamente excluídos do estoque da dívida para fins de apuração do saldo devedor, vedada a incidência de juros, de correção monetária ou de quaisquer acréscimos legais sobre esses valores após sua transferência. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-#### Seção II — DO SUPREMO TRIBUNAL FEDERAL
+#### Seção II
+
+DO SUPREMO TRIBUNAL FEDERAL
 
 **Art. 101.** O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada. (Redação dada pela Emenda Constitucional nº 122, de 2022)
 
@@ -2472,7 +2629,7 @@ c) julgar válida lei ou ato de governo local contestado em face desta Constitui
 
 d) julgar válida lei local contestada em face de lei federal. (Incluída pela Emenda Constitucional nº 45, de 2004)
 
-**§ 1.º** A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei. (Transformado do parágrafo único em § 1º pela Emenda Constitucional nº 3, de 17/03/93)
+**§ 1** .º A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei. (Transformado do parágrafo único em § 1º pela Emenda Constitucional nº 3, de 17/03/93)
 
 **§ 2º** As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal. (Redação dada pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)
 
@@ -2504,7 +2661,7 @@ IX - confederação sindical ou entidade de classe de âmbito nacional.
 
 **§ 3º** Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
 
-**§ 4.º** (Revogado pela Emenda Constitucional nº 45, de 2004)
+**§ 4** .º (Revogado pela Emenda Constitucional nº 45, de 2004)
 
 **Art. 103-A.** O Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na forma estabelecida em lei. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide Lei nº 11.417, de 2006).
 
@@ -2550,7 +2707,7 @@ XIII dois cidadãos, de notável saber jurídico e reputação ilibada, indicado
 
 **§ 4º** Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, cabendo-lhe, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura: (Incluído pela Emenda Constitucional nº 45, de 2004)
 
-I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências; (Incluído pela Emenda Constitucional nº 45, de 2004)
+I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 II - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência do Tribunal de Contas da União; (Incluído pela Emenda Constitucional nº 45, de 2004)
 
@@ -2576,7 +2733,9 @@ III requisitar e designar magistrados, delegando-lhes atribuições, e requisita
 
 **§ 7º** A União, inclusive no Distrito Federal e nos Territórios, criará ouvidorias de justiça, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Poder Judiciário, ou contra seus serviços auxiliares, representando diretamente ao Conselho Nacional de Justiça. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
-#### Seção III — DO SUPERIOR TRIBUNAL DE JUSTIÇA
+#### Seção III
+
+DO SUPERIOR TRIBUNAL DE JUSTIÇA
 
 **Art. 104.** O Superior Tribunal de Justiça compõe-se de, no mínimo, trinta e três Ministros.
 
@@ -2632,7 +2791,7 @@ I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, cabendo-l
 
 II - o Conselho da Justiça Federal, cabendo-lhe exercer, na forma da lei, a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus, como órgão central do sistema e com poderes correicionais, cujas decisões terão caráter vinculante. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
-**§ 2º** No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, a fim de que a admissão do recurso seja examinada pelo Tribunal, o qual somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento. (Incluído pela Emenda Constitucional nº 125, de 2022) (Regulamento) Vigência
+**§ 2º** No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, a fim de que a admissão do recurso seja examinada pelo Tribunal, o qual somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento. (Incluído pela Emenda Constitucional nº 125, de 2022) (Regulamento)
 
 **§ 3º** Haverá a relevância de que trata o § 2º deste artigo nos seguintes casos: (Incluído pela Emenda Constitucional nº 125, de 2022)
 
@@ -2648,7 +2807,9 @@ V - hipóteses em que o acórdão recorrido contrariar jurisprudência dominante
 
 VI - outras hipóteses previstas em lei. (Incluído pela Emenda Constitucional nº 125, de 2022)
 
-#### Seção IV — DOS TRIBUNAIS REGIONAIS FEDERAIS E DOS JUÍZES FEDERAIS
+#### Seção IV
+
+DOS TRIBUNAIS REGIONAIS FEDERAIS E DOS JUÍZES FEDERAIS
 
 **Art. 106.** São órgãos da Justiça Federal:
 
@@ -2804,7 +2965,9 @@ II os demais, mediante promoção de juízes do trabalho por antigüidade e mere
 
 **Art. 117.** e Parágrafo único. (Revogados pela Emenda Constitucional nº 24, de 1999)
 
-#### Seção VI — DOS TRIBUNAIS E JUÍZES ELEITORAIS
+#### Seção VI
+
+DOS TRIBUNAIS E JUÍZES ELEITORAIS
 
 **Art. 118.** São órgãos da Justiça Eleitoral:
 
@@ -2864,7 +3027,9 @@ IV - anularem diplomas ou decretarem a perda de mandatos eletivos federais ou es
 
 V - denegarem habeas corpus, mandado de segurança, habeas data ou mandado de injunção.
 
-#### Seção VII — DOS TRIBUNAIS E JUÍZES MILITARES
+#### Seção VII
+
+DOS TRIBUNAIS E JUÍZES MILITARES
 
 **Art. 122.** São órgãos da Justiça Militar:
 
@@ -2884,7 +3049,9 @@ II - dois, por escolha paritária, dentre juízes auditores e membros do Minist�
 
 **Parágrafo único.** A lei disporá sobre a organização, o funcionamento e a competência da Justiça Militar.
 
-#### Seção VIII — DOS TRIBUNAIS E JUÍZES DOS ESTADOS
+#### Seção VIII
+
+DOS TRIBUNAIS E JUÍZES DOS ESTADOS
 
 **Art. 125.** Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.
 
@@ -2906,11 +3073,15 @@ II - dois, por escolha paritária, dentre juízes auditores e membros do Minist�
 
 **Parágrafo único.** Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente no local do litígio.
 
-### CAPÍTULO IV — DAS FUNÇÕES ESSENCIAIS À JUSTIÇA
+#### CAPÍTULO IV
+
+DAS FUNÇÕES ESSENCIAIS À JUSTIÇA
 
 (Redação dada pela Emenda Constitucional nº 80, de 2014)
 
-#### Seção I — DO MINISTÉRIO PÚBLICO
+#### Seção I
+
+DO MINISTÉRIO PÚBLICO
 
 **Art. 127.** O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
 
@@ -3024,7 +3195,7 @@ VI dois cidadãos de notável saber jurídico e reputação ilibada, indicados u
 
 **§ 2º** Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe: (Incluído pela Emenda Constitucional nº 45, de 2004)
 
-I zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências; (Incluído pela Emenda Constitucional nº 45, de 2004)
+I - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 II zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas; (Incluído pela Emenda Constitucional nº 45, de 2004)
 
@@ -3046,7 +3217,9 @@ III requisitar e designar membros do Ministério Público, delegando-lhes atribu
 
 **§ 5º** Leis da União e dos Estados criarão ouvidorias do Ministério Público, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Ministério Público, inclusive contra seus serviços auxiliares, representando diretamente ao Conselho Nacional do Ministério Público. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
-#### Seção II — DA ADVOCACIA PÚBLICA
+#### Seção II
+
+DA ADVOCACIA PÚBLICA
 
 (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
@@ -3062,13 +3235,17 @@ III requisitar e designar membros do Ministério Público, delegando-lhes atribu
 
 **Parágrafo único.** Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
-#### Seção III — Da Advocacia
+#### Seção III
+
+Da Advocacia
 
 (Redação dada pela Emenda Constitucional nº 80, de 2014)
 
 **Art. 133.** O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
 
-#### Seção IV — Da Defensoria Pública
+#### Seção IV
+
+Da Defensoria Pública
 
 (Redação dada pela Emenda Constitucional nº 80, de 2014)
 
@@ -3084,11 +3261,17 @@ III requisitar e designar membros do Ministério Público, delegando-lhes atribu
 
 **Art. 135.** Os servidores integrantes das carreiras disciplinadas nas Seções II e III deste Capítulo serão remunerados na forma do art. 39, § 4º. (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
-## TÍTULO V — Da Defesa do Estado e Das Instituições Democráticas
+#### TÍTULO V
 
-### CAPÍTULO I — DO ESTADO DE DEFESA E DO ESTADO DE SÍTIO
+Da Defesa do Estado e Das Instituições Democráticas
 
-#### Seção I — DO ESTADO DE DEFESA
+#### CAPÍTULO I
+
+DO ESTADO DE DEFESA E DO ESTADO DE SÍTIO
+
+#### Seção I
+
+DO ESTADO DE DEFESA
 
 **Art. 136.** O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza.
 
@@ -3124,7 +3307,9 @@ IV - é vedada a incomunicabilidade do preso.
 
 **§ 7º** Rejeitado o decreto, cessa imediatamente o estado de defesa.
 
-#### Seção II — DO ESTADO DE SÍTIO
+#### Seção II
+
+DO ESTADO DE SÍTIO
 
 **Art. 137.** O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de:
 
@@ -3160,7 +3345,9 @@ VII - requisição de bens.
 
 **Parágrafo único.** Não se inclui nas restrições do inciso III a difusão de pronunciamentos de parlamentares efetuados em suas Casas Legislativas, desde que liberada pela respectiva Mesa.
 
-#### Seção III — DISPOSIÇÕES GERAIS
+#### Seção III
+
+DISPOSIÇÕES GERAIS
 
 **Art. 140.** A Mesa do Congresso Nacional, ouvidos os líderes partidários, designará Comissão composta de cinco de seus membros para acompanhar e fiscalizar a execução das medidas referentes ao estado de defesa e ao estado de sítio.
 
@@ -3168,7 +3355,9 @@ VII - requisição de bens.
 
 **Parágrafo único.** Logo que cesse o estado de defesa ou o estado de sítio, as medidas aplicadas em sua vigência serão relatadas pelo Presidente da República, em mensagem ao Congresso Nacional, com especificação e justificação das providências adotadas, com relação nominal dos atingidos e indicação das restrições aplicadas.
 
-### CAPÍTULO II — DAS FORÇAS ARMADAS
+#### CAPÍTULO II
+
+DAS FORÇAS ARMADAS
 
 **Art. 142.** As Forças Armadas, constituídas pela Marinha, pelo Exército e pela Aeronáutica, são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República, e destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem.
 
@@ -3204,15 +3393,23 @@ X - a lei disporá sobre o ingresso nas Forças Armadas, os limites de idade, a 
 
 **§ 2º** As mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos, porém, a outros encargos que a lei lhes atribuir. (Regulamento)
 
-### CAPÍTULO III — DA SEGURANÇA PÚBLICA
+#### CAPÍTULO III
 
-**Art. 144.** A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:
+DA SEGURANÇA PÚBLICA
+
+#### Seção I
+
+(Incluído pela Emenda Constitucional nº 142, de 2026)
+
+Disposições Gerais
+
+**Art. 144.** A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 I - polícia federal;
 
 II - polícia rodoviária federal;
 
-III - polícia ferroviária federal;
+III - (revogado); (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 IV - polícias civis;
 
@@ -3220,9 +3417,15 @@ V - polícias militares e corpos de bombeiros militares.
 
 VI - polícias penais federal, estaduais e distrital. (Redação dada pela Emenda Constitucional nº 104, de 2019)
 
+VII - polícias municipais. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 **§ 1º** A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a: (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
-I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei;
+I - apurar infrações penais: (Redação dada pela Emenda Constitucional nº 142, de 2026)
+
+a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público; (Incluído pela Emenda Constitucional nº 142, de 2026)
 
 II - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;
 
@@ -3230,35 +3433,147 @@ III - exercer as funções de polícia marítima, aeroportuária e de fronteiras
 
 IV - exercer, com exclusividade, as funções de polícia judiciária da União.
 
-**§ 2º** A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais. (Redação dada pela Emenda Constitucional nº 19, de 1998)
+**§ 2º** A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
-**§ 3º** A polícia ferroviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais. (Redação dada pela Emenda Constitucional nº 19, de 1998)
+**§ 2º** -A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 3º** (Revogado). (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 **§ 4º** Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
 
 **§ 5º** Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.
 
-**§ 5º-A.** Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. (Redação dada pela Emenda Constitucional nº 104, de 2019)
+**§ 5º** -A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
-**§ 6º** As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. (Redação dada pela Emenda Constitucional nº 104, de 2019)
+**§ 5º** -B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas. (Incluído pela Emenda Constitucional nº 142, de 2026)
 
-**§ 7º** A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades. (Vide Lei nº 13.675, de 2018) Vigência
+**§ 6º** As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. (Redação dada pela Emenda Constitucional nº 142, de 2026)
+
+**§ 7º** A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades. (Vide Lei nº 13.675, de 2018)
 
 **§ 8º** Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. (Vide Lei nº 13.022, de 2014)
 
+**§ 8º** -A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - para a criação da polícia municipal, são elegíveis os Municípios que: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+a) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+b) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+c) realizem a formação de acordo com os parâmetros nacionais básicos; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+d) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 8º** -B. As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
 **§ 9º** A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 4º do art. 39. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
-**§ 10.** A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas: (Incluído pela Emenda Constitucional nº 82, de 2014)
+**§ 10** . A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas: (Incluído pela Emenda Constitucional nº 82, de 2014)
 
 I - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e (Incluído pela Emenda Constitucional nº 82, de 2014)
 
 II - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei. (Incluído pela Emenda Constitucional nº 82, de 2014)
 
-## TÍTULO VI — Da Tributação e do Orçamento
+**§ 11** . A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)
 
-### CAPÍTULO I — DO SISTEMA TRIBUTÁRIO NACIONAL
+**§ 12** . A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere: (Incluído pela Emenda Constitucional nº 142, de 2026)
 
-#### Seção I — DOS PRINCÍPIOS GERAIS
+I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 13** . A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 14** . A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 15** . São competências comuns, na forma da lei, de todos os órgãos de segurança pública: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+#### Seção II
+
+(Incluído pela Emenda Constitucional nº 142, de 2026)
+
+Do Sistema Único de Segurança Pública
+
+**Art. 144-A.** Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - interoperabilidade de sistemas; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - compartilhamento de informações; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+IV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 1º** Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 2º** A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - as diretrizes de planejamento pactuado e de atuação descentralizada; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - o registro simplificado de infrações de menor potencial ofensivo; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - as regras para aquisição de material de natureza militar; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+IV - o regime jurídico especial para: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+a) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+b) a regulação, a contratação e o desenvolvimento de tecnologias avançadas; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+c) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 3º** A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 4º** É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 5º** Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição, devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+#### Seção III
+
+(Incluído pela Emenda Constitucional nº 142, de 2026)
+
+Do Sistema de Políticas Penais
+
+**Art. 144-B.** O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - alocar e transferir presos por critérios técnicos e legais; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - executar o regime disciplinar interno e aplicar sanções administrativas; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+IV - organizar visitas e o atendimento jurídico e escolar; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+V - operar tecnologias de segurança. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+#### TÍTULO VI
+
+Da Tributação e do Orçamento
+
+#### CAPÍTULO I
+
+DO SISTEMA TRIBUTÁRIO NACIONAL
+
+#### Seção I
+
+DOS PRINCÍPIOS GERAIS
 
 **Art. 145.** A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
 
@@ -3326,11 +3641,11 @@ II - no caso de investimento público de caráter urgente e de relevante interes
 
 **§ 1º** A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. (Redação dada pela Emenda Constitucional nº 103, de 2019) (Vigência
 
-**§ 1º-A.** Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
+**§ 1º** -A. Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
 
-**§ 1º-B.** Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o deficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
+**§ 1º** -B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o deficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
 
-**§ 1º-C.** A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
+**§ 1º** -C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
 
 **§ 2º** As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
@@ -3372,7 +3687,9 @@ IV - regras de não cumulatividade e de creditamento. (Incluído pela Emenda Con
 
 **§ 3º** Nas importações efetuadas pela administração pública direta, por autarquias e por fundações públicas, o disposto no art. 150, VI, "a", será implementado na forma do disposto no caput e no § 1º, assegurada a igualdade de tratamento em relação às aquisições internas. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-#### Seção II — DAS LIMITAÇÕES DO PODER DE TRIBUTAR
+#### Seção II
+
+DAS LIMITAÇÕES DO PODER DE TRIBUTAR
 
 **Art. 150.** Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
 
@@ -3428,7 +3745,9 @@ III - instituir isenções de tributos da competência dos Estados, do Distrito 
 
 **Art. 152.** É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
 
-#### Seção III — DOS IMPOSTOS DA UNIÃO
+#### Seção III
+
+DOS IMPOSTOS DA UNIÃO
 
 **Art. 153.** Compete à União instituir impostos sobre:
 
@@ -3502,13 +3821,15 @@ I - mediante lei complementar, impostos não previstos no artigo anterior, desde
 
 II - na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária, os quais serão suprimidos, gradativamente, cessadas as causas de sua criação.
 
-#### Seção IV — DOS IMPOSTOS DOS ESTADOS E DO DISTRITO FEDERAL
+#### Seção IV
+
+DOS IMPOSTOS DOS ESTADOS E DO DISTRITO FEDERAL
 
 **Art. 155.** Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
 
 I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
 
-II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023)
 
 III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
 
@@ -3532,7 +3853,7 @@ VI - será progressivo em razão do valor do quinhão, do legado ou da doação;
 
 VII - não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 2º** O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**§ 2º** O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023)
 
 I - será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;
 
@@ -3606,7 +3927,7 @@ i) fixar a base de cálculo, de modo que o montante do imposto a integre, també
 
 **§ 3º** À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-**§ 4º** Na hipótese do inciso XII, h, observar-se-á o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**§ 4º** Na hipótese do inciso XII, h, observar-se-á o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023)
 
 I - nas operações com os lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; (Incluído pela Emenda Constitucional nº 33, de 2001)
 
@@ -3622,7 +3943,7 @@ b) poderão ser específicas, por unidade de medida adotada, ou ad valorem, inci
 
 c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b. (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-**§ 5º** As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g. (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**§ 5º** As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g. (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023)
 
 **§ 6º** O imposto previsto no inciso III: (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 
@@ -3642,7 +3963,9 @@ d) tratores e máquinas agrícolas. (Incluído pela Emenda Constitucional nº 13
 
 e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques. (Incluído pela Emenda Constitucional nº 137, de 2025)
 
-#### Seção V — DOS IMPOSTOS DOS MUNICÍPIOS
+#### Seção V
+
+DOS IMPOSTOS DOS MUNICÍPIOS
 
 **Art. 156.** Compete aos Municípios instituir impostos sobre:
 
@@ -3650,7 +3973,7 @@ I - propriedade predial e territorial urbana;
 
 II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
 
-III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023)
 
 IV - (Revogado pela Emenda Constitucional nº 3, de 1993)
 
@@ -3662,7 +3985,7 @@ II – ter alíquotas diferentes de acordo com a localização e o uso do imóve
 
 III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 1º-A** O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. (Incluído pela Emenda Constitucional nº 116, de 2022)
+**§ 1º** -A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. (Incluído pela Emenda Constitucional nº 116, de 2022)
 
 **§ 2º** O imposto previsto no inciso II:
 
@@ -3670,7 +3993,7 @@ I - não incide sobre a transmissão de bens ou direitos incorporados ao patrim�
 
 II - compete ao Município da situação do bem.
 
-**§ 3º** Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: (Redação dada pela Emenda Constitucional nº 37, de 2002) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**§ 3º** Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: (Redação dada pela Emenda Constitucional nº 37, de 2002) (Vide Emenda Constitucional nº 132, de 2023)
 
 I - fixar as suas alíquotas máximas e mínimas; (Redação dada pela Emenda Constitucional nº 37, de 2002)
 
@@ -3804,13 +4127,13 @@ I - deverá ser compensada pela elevação ou redução, pelo Senado Federal, da
 
 II - somente entrará em vigor com o início da produção de efeitos do ajuste das alíquotas de referência de que trata o inciso I deste parágrafo. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 10.** Os Estados, o Distrito Federal e os Municípios poderão optar por vincular suas alíquotas à alíquota de referência de que trata o § 1º, XII. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 10** . Os Estados, o Distrito Federal e os Municípios poderão optar por vincular suas alíquotas à alíquota de referência de que trata o § 1º, XII. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 11.** Projeto de lei complementar em tramitação no Congresso Nacional que reduza ou aumente a arrecadação do imposto somente será apreciado se acompanhado de estimativa de impacto no valor das alíquotas de referência de que trata o § 1º, XII. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 11** . Projeto de lei complementar em tramitação no Congresso Nacional que reduza ou aumente a arrecadação do imposto somente será apreciado se acompanhado de estimativa de impacto no valor das alíquotas de referência de que trata o § 1º, XII. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 12.** A devolução de que trata o § 5º, VIII, não será considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, não se aplicando a ela, ainda, o disposto no art. 158, IV, "b". (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 12** . A devolução de que trata o § 5º, VIII, não será considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, não se aplicando a ela, ainda, o disposto no art. 158, IV, "b". (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 13.** A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 13** . A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 **Art. 156-B.** Os Estados, o Distrito Federal e os Municípios exercerão de forma integrada, exclusivamente por meio do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos e limites estabelecidos nesta Constituição e em lei complementar, as seguintes competências administrativas relativas ao imposto de que trata o art. 156-A: (Incluído pela Emenda Constitucional nº 132, de 2023)
 
@@ -3866,7 +4189,9 @@ II - em relação ao conjunto dos Municípios e do Distrito Federal, da maioria 
 
 **§ 8º** Lei complementar poderá prever a integração do contencioso administrativo relativo aos tributos previstos nos arts. 156-A e 195, V. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-#### Seção VI — DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS
+#### Seção VI
+
+DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS
 
 **Art. 157.** Pertencem aos Estados e ao Distrito Federal:
 
@@ -3884,7 +4209,7 @@ III - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado
 
 IV - 25% (vinte e cinco por cento): (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-a) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação; (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+a) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação; (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Emenda Constitucional nº 132, de 2023)
 
 b) do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
@@ -3918,7 +4243,7 @@ d) um por cento ao Fundo de Participação dos Municípios, que será entregue n
 
 e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de julho de cada ano; (Incluída pela Emenda Constitucional nº 84, de 2014)
 
-f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de setembro de cada ano; (Incluído pela Emenda Constitucional nº 112, de 2021) Produção de efeitos
+f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de setembro de cada ano; (Incluído pela Emenda Constitucional nº 112, de 2021)
 
 II - do produto da arrecadação do imposto sobre produtos industrializados e do imposto previsto no art. 153, VIII, 10% (dez por cento) aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
@@ -3966,7 +4291,7 @@ II – ao cumprimento do disposto no art. 198, § 2º, incisos II e III. (Inclu�
 
 **Art. 161.** Cabe à lei complementar:
 
-I - definir valor adicionado para fins do disposto no art. 158, § 1º, I; (Redação dada pela Emenda Constitucional nº 132, de 2023) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+I - definir valor adicionado para fins do disposto no art. 158, § 1º, I; (Redação dada pela Emenda Constitucional nº 132, de 2023) (Vide Emenda Constitucional nº 132, de 2023)
 
 II - estabelecer normas sobre a entrega dos recursos de que trata o art. 159, especialmente sobre os critérios de rateio dos fundos previstos em seu inciso I, objetivando promover o equilíbrio sócio-econômico entre Estados e entre Municípios;
 
@@ -3978,9 +4303,13 @@ III - dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quota
 
 **Parágrafo único.** Os dados divulgados pela União serão discriminados por Estado e por Município; os dos Estados, por Município.
 
-### CAPÍTULO II — DAS FINANÇAS PÚBLICAS
+#### CAPÍTULO II
 
-#### Seção I — NORMAS GERAIS
+DAS FINANÇAS PÚBLICAS
+
+#### Seção I
+
+NORMAS GERAIS
 
 **Art. 163.** Lei complementar disporá sobre:
 
@@ -4028,7 +4357,9 @@ IX - condições e limites para concessão, ampliação ou prorrogação de ince
 
 **Parágrafo único.** A elaboração e a execução de planos e orçamentos devem refletir a compatibilidade dos indicadores fiscais com a sustentabilidade da dívida. (Incluído pela Emenda Constitucional nº 109, de 2021)
 
-#### Seção II — DOS ORÇAMENTOS
+#### Seção II
+
+DOS ORÇAMENTOS
 
 **Art. 165.** Leis de iniciativa do Poder Executivo estabelecerão:
 
@@ -4068,9 +4399,9 @@ II - estabelecer normas de gestão financeira e patrimonial da administração d
 
 III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter obrigatório, para a realização do disposto nos §§ 11 e 12 do art. 166. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
-**§ 10.** A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade. (Incluído pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
+**§ 10** . A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade. (Incluído pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
-**§ 11.** O disposto no § 10 deste artigo, nos termos da lei de diretrizes orçamentárias: (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
+**§ 11** . O disposto no § 10 deste artigo, nos termos da lei de diretrizes orçamentárias: (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
 
 I - subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas e não impede o cancelamento necessário à abertura de créditos adicionais;
 
@@ -4078,27 +4409,27 @@ II - não se aplica nos casos de impedimentos de ordem técnica devidamente just
 
 III - aplica-se exclusivamente às despesas primárias discricionárias.
 
-**§ 12.** Integrará a lei de diretrizes orçamentárias, para o exercício a que se refere e, pelo menos, para os 2 (dois) exercícios subsequentes, anexo com previsão de agregados fiscais e a proporção dos recursos para investimentos que serão alocados na lei orçamentária anual para a continuidade daqueles em andamento. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
+**§ 12** . Integrará a lei de diretrizes orçamentárias, para o exercício a que se refere e, pelo menos, para os 2 (dois) exercícios subsequentes, anexo com previsão de agregados fiscais e a proporção dos recursos para investimentos que serão alocados na lei orçamentária anual para a continuidade daqueles em andamento. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
 
-**§ 13.** O disposto no inciso III do § 9º e nos §§ 10, 11 e 12 deste artigo aplica-se exclusivamente aos orçamentos fiscal e da seguridade social da União. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
+**§ 13** . O disposto no inciso III do § 9º e nos §§ 10, 11 e 12 deste artigo aplica-se exclusivamente aos orçamentos fiscal e da seguridade social da União. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
 
-**§ 14.** A lei orçamentária anual poderá conter previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
+**§ 14** . A lei orçamentária anual poderá conter previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
 
-**§ 15.** A União organizará e manterá registro centralizado de projetos de investimento contendo, por Estado ou Distrito Federal, pelo menos, análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
+**§ 15** . A União organizará e manterá registro centralizado de projetos de investimento contendo, por Estado ou Distrito Federal, pelo menos, análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira. (Incluído pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
 
-**§ 16.** As leis de que trata este artigo devem observar, no que couber, os resultados do monitoramento e da avaliação das políticas públicas previstos no § 16 do art. 37 desta Constituição. (Incluído pela Emenda Constitucional nº 109, de 2021)
+**§ 16** . As leis de que trata este artigo devem observar, no que couber, os resultados do monitoramento e da avaliação das políticas públicas previstos no § 16 do art. 37 desta Constituição. (Incluído pela Emenda Constitucional nº 109, de 2021)
 
-**§ 17.** Para o cumprimento do disposto no inciso I do § 11 deste artigo, o Poder Executivo poderá reduzir ou limitar, na elaboração e na execução das leis orçamentárias, as despesas com a concessão de subsídios, subvenções e benefícios de natureza financeira, inclusive os relativos a indenizações e restituições por perdas econômicas, observado o ato jurídico perfeito. (Incluído pela Emenda Constitucional nº 135, de 2024)
+**§ 17** . Para o cumprimento do disposto no inciso I do § 11 deste artigo, o Poder Executivo poderá reduzir ou limitar, na elaboração e na execução das leis orçamentárias, as despesas com a concessão de subsídios, subvenções e benefícios de natureza financeira, inclusive os relativos a indenizações e restituições por perdas econômicas, observado o ato jurídico perfeito. (Incluído pela Emenda Constitucional nº 135, de 2024)
 
-**§ 18.** A partir do exercício financeiro de 2026, serão excluídas do limite individualizado do Poder Executivo estabelecido na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, as despesas com precatórios e requisições de pequeno valor. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 18** . A partir do exercício financeiro de 2026, serão excluídas do limite individualizado do Poder Executivo estabelecido na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, as despesas com precatórios e requisições de pequeno valor. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 19.** A partir de 2026, o limite individualizado para o Poder Executivo é aquele estabelecido nos termos da lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, considerados os créditos suplementares e especiais incorporados ao limite de despesa de 2025, e deduzido do valor correspondente ao limite de que trata o art. 107-A do Ato das Disposições Constitucionais Transitórias considerado para elaboração do projeto de lei orçamentária anual de 2025, corrigido pelo IPCA, nos termos da referida lei complementar. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 19** . A partir de 2026, o limite individualizado para o Poder Executivo é aquele estabelecido nos termos da lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, considerados os créditos suplementares e especiais incorporados ao limite de despesa de 2025, e deduzido do valor correspondente ao limite de que trata o art. 107-A do Ato das Disposições Constitucionais Transitórias considerado para elaboração do projeto de lei orçamentária anual de 2025, corrigido pelo IPCA, nos termos da referida lei complementar. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 20.** O disposto nos §§ 18 e 19 deste artigo não implicará revisão da base de cálculo dos limites individualizados estabelecidos na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 20** . O disposto nos §§ 18 e 19 deste artigo não implicará revisão da base de cálculo dos limites individualizados estabelecidos na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 21.** A partir de 2027, as despesas anuais da União com precatórios e requisições de pequeno valor, decorrentes de decisões judiciais transitadas em julgado, de que trata o art. 100 desta Constituição, serão incorporadas gradualmente na apuração da meta de resultado primário estabelecida na lei de diretrizes orçamentárias, de forma cumulativa a cada exercício, em, no mínimo, 10% (dez por cento) do montante previsto dessas despesas. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 21** . A partir de 2027, as despesas anuais da União com precatórios e requisições de pequeno valor, decorrentes de decisões judiciais transitadas em julgado, de que trata o art. 100 desta Constituição, serão incorporadas gradualmente na apuração da meta de resultado primário estabelecida na lei de diretrizes orçamentárias, de forma cumulativa a cada exercício, em, no mínimo, 10% (dez por cento) do montante previsto dessas despesas. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 22.** Para o exercício financeiro de 2026, não será computado na meta de resultado primário estabelecida na lei de diretrizes orçamentárias o valor excedente ao limite de que trata o art. 107-A do Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 22** . Para o exercício financeiro de 2026, não será computado na meta de resultado primário estabelecida na lei de diretrizes orçamentárias o valor excedente ao limite de que trata o art. 107-A do Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
 **Art. 166.** Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
 
@@ -4140,17 +4471,17 @@ b) com os dispositivos do texto do projeto de lei.
 
 **§ 9º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, observado que a metade desse percentual será destinada a ações e serviços públicos de saúde. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
 
-**§ 9º-A** Do limite a que se refere o § 9º deste artigo, 1,55% (um inteiro e cinquenta e cinco centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por cento) às de Senadores. (Incluído pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
+**§ 9º** -A Do limite a que se refere o § 9º deste artigo, 1,55% (um inteiro e cinquenta e cinco centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por cento) às de Senadores. (Incluído pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
 
-**§ 10.** A execução do montante destinado a ações e serviços públicos de saúde previsto no § 9º, inclusive custeio, será computada para fins do cumprimento do inciso I do § 2º do art. 198, vedada a destinação para pagamento de pessoal ou encargos sociais. (Incluído pela Emenda Constitucional nº 86, de 2015) (Vide ADI 7697)
+**§ 10** . A execução do montante destinado a ações e serviços públicos de saúde previsto no § 9º, inclusive custeio, será computada para fins do cumprimento do inciso I do § 2º do art. 198, vedada a destinação para pagamento de pessoal ou encargos sociais. (Incluído pela Emenda Constitucional nº 86, de 2015) (Vide ADI 7697)
 
-**§ 11.** É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 9º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 desta Constituição, observado o disposto no § 9º-A deste artigo. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
+**§ 11** . É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 9º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 desta Constituição, observado o disposto no § 9º-A deste artigo. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
 
-**§ 12.** A garantia de execução de que trata o § 11 deste artigo aplica-se também às programações incluídas por todas as emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito Federal, no montante de até 1% (um por cento) da receita corrente líquida realizada no exercício anterior. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide) (Vide) (Vide ADI 7697)
+**§ 12** . A garantia de execução de que trata o § 11 deste artigo aplica-se também às programações incluídas por todas as emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito Federal, no montante de até 1% (um por cento) da receita corrente líquida realizada no exercício anterior. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide) (Vide) (Vide ADI 7697)
 
-**§ 13.** As programações orçamentárias previstas nos §§ 11 e 12 deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
+**§ 13** . As programações orçamentárias previstas nos §§ 11 e 12 deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
-**§ 14.** Para fins de cumprimento do disposto nos §§ 11 e 12 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
+**§ 14** . Para fins de cumprimento do disposto nos §§ 11 e 12 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
 I - (revogado); (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito)
 
@@ -4160,17 +4491,17 @@ III - (revogado); (Redação dada pela Emenda Constitucional nº 100, de 2019) (
 
 IV - (revogado). (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito)
 
-**§ 15.** (Revogado) (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito)
+**§ 15** . (Revogado) (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito)
 
-**§ 16.** Quando a transferência obrigatória da União para a execução da programação prevista nos §§ 11 e 12 deste artigo for destinada a Estados, ao Distrito Federal e a Municípios, independerá da adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
+**§ 16** . Quando a transferência obrigatória da União para a execução da programação prevista nos §§ 11 e 12 deste artigo for destinada a Estados, ao Distrito Federal e a Municípios, independerá da adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
-**§ 17.** Os restos a pagar provenientes das programações orçamentárias previstas nos §§ 11 e 12 deste artigo poderão ser considerados para fins de cumprimento da execução financeira até o limite de 1% (um por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto de lei orçamentária, para as programações das emendas individuais, e até o limite de 0,5% (cinco décimos por cento), para as programações das emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito Federal. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
+**§ 17** . Os restos a pagar provenientes das programações orçamentárias previstas nos §§ 11 e 12 deste artigo poderão ser considerados para fins de cumprimento da execução financeira até o limite de 1% (um por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto de lei orçamentária, para as programações das emendas individuais, e até o limite de 0,5% (cinco décimos por cento), para as programações das emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito Federal. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
 
-**§ 18.** Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
+**§ 18** . Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
-**§ 19.** Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
+**§ 19** . Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo. (Redação dada pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)
 
-**§ 20.** As programações de que trata o § 12 deste artigo, quando versarem sobre o início de investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a conclusão da obra ou do empreendimento. (Incluído pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
+**§ 20** . As programações de que trata o § 12 deste artigo, quando versarem sobre o início de investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a conclusão da obra ou do empreendimento. (Incluído pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) (Vide ADI 7697)
 
 **Art. 166-A.** As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de: (Incluído pela Emenda Constitucional nº 105, de 2019) (Vide ADI 7697)
 
@@ -4366,9 +4697,13 @@ II - exoneração dos servidores não estáveis. (Incluído pela Emenda Constitu
 
 **§ 7º** Lei federal disporá sobre as normas gerais a serem obedecidas na efetivação do disposto no § 4º. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
-## TÍTULO VII — Da Ordem Econômica e Financeira
+#### TÍTULO VII
 
-### CAPÍTULO I — DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
+Da Ordem Econômica e Financeira
+
+#### CAPÍTULO I
+
+DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 
 **Art. 170.** A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados os seguintes princípios:
 
@@ -4502,7 +4837,9 @@ d) ao pagamento de subsídios a tarifas de transporte público coletivo de passa
 
 **Art. 181.** O atendimento de requisição de documento ou informação de natureza comercial, feita por autoridade administrativa ou judiciária estrangeira, a pessoa física ou jurídica residente ou domiciliada no País dependerá de autorização do Poder competente.
 
-### CAPÍTULO II — DA POLÍTICA URBANA
+#### CAPÍTULO II
+
+DA POLÍTICA URBANA
 
 **Art. 182.** A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes. (Regulamento) (Vide Lei nº 13.311, de 11 de julho de 2016)
 
@@ -4528,7 +4865,9 @@ III - desapropriação com pagamento mediante títulos da dívida pública de em
 
 **§ 3º** Os imóveis públicos não serão adquiridos por usucapião.
 
-### CAPÍTULO III — DA POLÍTICA AGRÍCOLA E FUNDIÁRIA E DA REFORMA AGRÁRIA Regulamento
+#### CAPÍTULO III
+
+DA POLÍTICA AGRÍCOLA E FUNDIÁRIA E DA REFORMA AGRÁRIA Regulamento
 
 **Art. 184.** Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a partir do segundo ano de sua emissão, e cuja utilização será definida em lei.
 
@@ -4598,7 +4937,9 @@ VIII - a habitação para o trabalhador rural.
 
 **Parágrafo único.** Os imóveis públicos não serão adquiridos por usucapião.
 
-### CAPÍTULO IV — DO SISTEMA FINANCEIRO NACIONAL
+#### CAPÍTULO IV
+
+DO SISTEMA FINANCEIRO NACIONAL
 
 **Art. 192.** O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento equilibrado do País e a servir aos interesses da coletividade, em todas as partes que o compõem, abrangendo as cooperativas de crédito, será regulado por leis complementares que disporão, inclusive, sobre a participação do capital estrangeiro nas instituições que o integram. (Redação dada pela Emenda Constitucional nº 40, de 2003) (Vide Lei nº 8.392, de 1991)
 
@@ -4622,23 +4963,31 @@ VII - (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
 
 VIII - (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
 
-§ 1°- (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
+**§ 1°** - (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
 
-§ 2°- (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
+**§ 2°** - (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
 
-§ 3°- (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
+**§ 3°** - (Revogado) (Redação dada pela Emenda Constitucional nº 40, de 2003)
 
-## TÍTULO VIII — Da Ordem Social
+#### TÍTULO VIII
 
-### CAPÍTULO I — DISPOSIÇÃO GERAL
+Da Ordem Social
+
+#### CAPÍTULO I
+
+DISPOSIÇÃO GERAL
 
 **Art. 193.** A ordem social tem como base o primado do trabalho, e como objetivo o bem-estar e a justiça sociais.
 
 **Parágrafo único.** O Estado exercerá a função de planejamento das políticas sociais, assegurada, na forma da lei, a participação da sociedade nos processos de formulação, de monitoramento, de controle e de avaliação dessas políticas. (Incluído pela Emenda Constitucional nº 108, de 2020)
 
-### CAPÍTULO II — DA SEGURIDADE SOCIAL
+#### CAPÍTULO II
 
-#### Seção I — DISPOSIÇÕES GERAIS
+DA SEGURIDADE SOCIAL
+
+#### Seção I
+
+DISPOSIÇÕES GERAIS
 
 **Art. 194.** A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
 
@@ -4664,7 +5013,7 @@ I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, in
 
 a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício; (Incluído pela Emenda Constitucional nº 20, de 1998)
 
-b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023)
 
 c) o lucro; (Incluído pela Emenda Constitucional nº 20, de 1998)
 
@@ -4672,7 +5021,7 @@ II - do trabalhador e dos demais segurados da previdência social, podendo ser a
 
 III - sobre a receita de concursos de prognósticos.
 
-IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023)
 
 V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
 
@@ -4694,27 +5043,29 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 
 **§ 9º** As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 10.** A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
+**§ 10** . A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
 
-**§ 11.** São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 11** . São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 12.** A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do caput, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**§ 12** . A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do caput, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023)
 
-**§ 13.** (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 13** . (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 14.** O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 14** . O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 15.** A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 15** . A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 16.** Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 16** . Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 17.** A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 17** . A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 18.** Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 18** . Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 19.** A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 19** . A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-#### Seção II — DA SAÚDE
+#### Seção II
+
+DA SAÚDE
 
 **Art. 196.** A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
 
@@ -4740,7 +5091,7 @@ II - no caso dos Estados e do Distrito Federal, o produto da arrecadação dos i
 
 III - no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 156 e 156-A e dos recursos de que tratam os arts. 158 e 159, I, "b", e § 3º. (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-**§ 3º** Lei complementar, que será reavaliada pelo menos a cada cinco anos, estabelecerá: (Incluído pela Emenda Constitucional nº 29, de 2000) Regulamento
+**§ 3º** Lei complementar, que será reavaliada pelo menos a cada cinco anos, estabelecerá: (Incluído pela Emenda Constitucional nº 29, de 2000)
 
 I - os percentuais de que tratam os incisos II e III do § 2º; (Redação dada pela Emenda Constitucional nº 86, de 2015)
 
@@ -4752,11 +5103,11 @@ IV - (revogado). (Redação dada pela Emenda Constitucional nº 86, de 2015)
 
 **§ 4º** Os gestores locais do sistema único de saúde poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação. (Incluído pela Emenda Constitucional nº 51, de 2006)
 
-**§ 4º-A.** É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei. (Incluído pela Emenda Constitucional nº 140, de 2026)
+**§ 4º** -A. É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei. (Incluído pela Emenda Constitucional nº 140, de 2026)
 
-**§ 4º-B.** Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo. (Incluído pela Emenda Constitucional nº 140, de 2026)
+**§ 4º** -B. Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo. (Incluído pela Emenda Constitucional nº 140, de 2026)
 
-**§ 5º** Lei federal disporá sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias, competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial. (Redação dada pela Emenda Constitucional nº 63, de 2010) Regulamento
+**§ 5º** Lei federal disporá sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias, competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial. (Redação dada pela Emenda Constitucional nº 63, de 2010)
 
 **§ 6º** Além das hipóteses previstas no § 1º do art. 41 e no § 4º do art. 169 da Constituição Federal, o servidor que exerça funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias poderá perder o cargo em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício. (Incluído pela Emenda Constitucional nº 51, de 2006)
 
@@ -4766,17 +5117,17 @@ IV - (revogado). (Redação dada pela Emenda Constitucional nº 86, de 2015)
 
 **§ 9º** O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias não será inferior a 2 (dois) salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal. (Incluído pela Emenda Constitucional nº 120, de 2022)
 
-**§ 10.** Os agentes comunitários de saúde e os agentes de combate às endemias terão, em razão dos riscos inerentes às funções desempenhadas, direito à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição, e ao adicional de insalubridade. (Redação dada pela Emenda Constitucional nº 140, de 2026)
+**§ 10** . Os agentes comunitários de saúde e os agentes de combate às endemias terão, em razão dos riscos inerentes às funções desempenhadas, direito à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição, e ao adicional de insalubridade. (Redação dada pela Emenda Constitucional nº 140, de 2026)
 
-**§ 11.** Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal. (Incluído pela Emenda Constitucional nº 120, de 2022)
+**§ 11** . Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal. (Incluído pela Emenda Constitucional nº 120, de 2022)
 
-**§ 12.** Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, a serem observados por pessoas jurídicas de direito público e de direito privado. (Incluído pela Emenda Constitucional nº 124, de 2022)
+**§ 12** . Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, a serem observados por pessoas jurídicas de direito público e de direito privado. (Incluído pela Emenda Constitucional nº 124, de 2022)
 
-**§ 13.** A União, os Estados, o Distrito Federal e os Municípios, até o final do exercício financeiro em que for publicada a lei de que trata o § 12 deste artigo, adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional. (Incluído pela Emenda Constitucional nº 124, de 2022)
+**§ 13** . A União, os Estados, o Distrito Federal e os Municípios, até o final do exercício financeiro em que for publicada a lei de que trata o § 12 deste artigo, adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional. (Incluído pela Emenda Constitucional nº 124, de 2022)
 
-**§ 14.** Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo. (Incluído pela Emenda Constitucional nº 127, de 2022)
+**§ 14** . Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo. (Incluído pela Emenda Constitucional nº 127, de 2022)
 
-**§ 15.** Os recursos federais destinados aos pagamentos da assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo serão consignados no orçamento geral da União com dotação própria e exclusiva. (Incluído pela Emenda Constitucional nº 127, de 2022)
+**§ 15** . Os recursos federais destinados aos pagamentos da assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo serão consignados no orçamento geral da União com dotação própria e exclusiva. (Incluído pela Emenda Constitucional nº 127, de 2022)
 
 **Art. 199.** A assistência à saúde é livre à iniciativa privada.
 
@@ -4806,7 +5157,9 @@ VII - participar do controle e fiscalização da produção, transporte, guarda 
 
 VIII - colaborar na proteção do meio ambiente, nele compreendido o do trabalho.
 
-#### Seção III — DA PREVIDÊNCIA SOCIAL
+#### Seção III
+
+DA PREVIDÊNCIA SOCIAL
 
 **Art. 201.** A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
@@ -4844,25 +5197,25 @@ II - 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de ida
 
 **§ 8º** O requisito de idade a que se refere o inciso I do § 7º será reduzido em 5 (cinco) anos, para o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 8º-A.** O requisito de idade a que se refere o inciso I do § 7º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)
+**§ 8º** -A. O requisito de idade a que se refere o inciso I do § 7º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)
 
 **§ 9º** Para fins de aposentadoria, será assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral de Previdência Social e os regimes próprios de previdência social, e destes entre si, observada a compensação financeira, de acordo com os critérios estabelecidos em lei. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 9º-A.** O tempo de serviço militar exercido nas atividades de que tratam os arts. 42, 142 e 143 e o tempo de contribuição ao Regime Geral de Previdência Social ou a regime próprio de previdência social terão contagem recíproca para fins de inativação militar ou aposentadoria, e a compensação financeira será devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição aos demais regimes. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 9º** -A. O tempo de serviço militar exercido nas atividades de que tratam os arts. 42, 142 e 143 e o tempo de contribuição ao Regime Geral de Previdência Social ou a regime próprio de previdência social terão contagem recíproca para fins de inativação militar ou aposentadoria, e a compensação financeira será devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição aos demais regimes. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 10.** Lei complementar poderá disciplinar a cobertura de benefícios não programados, inclusive os decorrentes de acidente do trabalho, a ser atendida concorrentemente pelo Regime Geral de Previdência Social e pelo setor privado. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 10** . Lei complementar poderá disciplinar a cobertura de benefícios não programados, inclusive os decorrentes de acidente do trabalho, a ser atendida concorrentemente pelo Regime Geral de Previdência Social e pelo setor privado. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 11.** Os ganhos habituais do empregado, a qualquer título, serão incorporados ao salário para efeito de contribuição previdenciária e conseqüente repercussão em benefícios, nos casos e na forma da lei. (Incluído dada pela Emenda Constitucional nº 20, de 1998)
+**§ 11** . Os ganhos habituais do empregado, a qualquer título, serão incorporados ao salário para efeito de contribuição previdenciária e conseqüente repercussão em benefícios, nos casos e na forma da lei. (Incluído dada pela Emenda Constitucional nº 20, de 1998)
 
-**§ 12.** Lei instituirá sistema especial de inclusão previdenciária, com alíquotas diferenciadas, para atender aos trabalhadores de baixa renda, inclusive os que se encontram em situação de informalidade, e àqueles sem renda própria que se dediquem exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencentes a famílias de baixa renda. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 12** . Lei instituirá sistema especial de inclusão previdenciária, com alíquotas diferenciadas, para atender aos trabalhadores de baixa renda, inclusive os que se encontram em situação de informalidade, e àqueles sem renda própria que se dediquem exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencentes a famílias de baixa renda. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 13.** A aposentadoria concedida ao segurado de que trata o § 12 terá valor de 1 (um) salário-mínimo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+**§ 13** . A aposentadoria concedida ao segurado de que trata o § 12 terá valor de 1 (um) salário-mínimo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-**§ 14.** É vedada a contagem de tempo de contribuição fictício para efeito de concessão dos benefícios previdenciários e de contagem recíproca. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 14** . É vedada a contagem de tempo de contribuição fictício para efeito de concessão dos benefícios previdenciários e de contagem recíproca. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 15.** Lei complementar estabelecerá vedações, regras e condições para a acumulação de benefícios previdenciários. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 15** . Lei complementar estabelecerá vedações, regras e condições para a acumulação de benefícios previdenciários. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
-**§ 16.** Os empregados dos consórcios públicos, das empresas públicas, das sociedades de economia mista e das suas subsidiárias serão aposentados compulsoriamente, observado o cumprimento do tempo mínimo de contribuição, ao atingir a idade máxima de que trata o inciso II do § 1º do art. 40, na forma estabelecida em lei. (Incluído pela Emenda Constitucional nº 103, de 2019)
+**§ 16** . Os empregados dos consórcios públicos, das empresas públicas, das sociedades de economia mista e das suas subsidiárias serão aposentados compulsoriamente, observado o cumprimento do tempo mínimo de contribuição, ao atingir a idade máxima de que trata o inciso II do § 1º do art. 40, na forma estabelecida em lei. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 **Art. 202.** O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, será facultativo, baseado na constituição de reservas que garantam o benefício contratado, e regulado por lei complementar. (Redação dada pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 20, de 1998)
 
@@ -4878,7 +5231,9 @@ II - 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de ida
 
 **§ 6º** Lei complementar estabelecerá os requisitos para a designação dos membros das diretorias das entidades fechadas de previdência complementar instituídas pelos patrocinadores de que trata o § 4º e disciplinará a inserção dos participantes nos colegiados e instâncias de decisão em que seus interesses sejam objeto de discussão e deliberação. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
-#### Seção IV — DA ASSISTÊNCIA SOCIAL
+#### Seção IV
+
+DA ASSISTÊNCIA SOCIAL
 
 **Art. 203.** A assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade social, e tem por objetivos:
 
@@ -4908,9 +5263,13 @@ II - serviço da dívida; (Incluído pela Emenda Constitucional nº 42, de 19.12
 
 III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 
-### CAPÍTULO III — DA EDUCAÇÃO, DA CULTURA E DO DESPORTO
+#### CAPÍTULO III
 
-#### Seção I — DA EDUCAÇÃO
+DA EDUCAÇÃO, DA CULTURA E DO DESPORTO
+
+#### Seção I
+
+DA EDUCAÇÃO
 
 **Art. 205.** A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
 
@@ -5012,7 +5371,7 @@ II - autorização e avaliação de qualidade pelo Poder Público.
 
 **§ 9º** A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com educação nas esferas estadual, distrital e municipal. (Incluído pela Emenda Constitucional nº 108, de 2020)
 
-**Art. 212-A.** Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o caput do art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração condigna de seus profissionais, respeitadas as seguintes disposições: (Incluído pela Emenda Constitucional nº 108, de 2020) Regulamento
+**Art. 212-A.** Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o caput do art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração condigna de seus profissionais, respeitadas as seguintes disposições: (Incluído pela Emenda Constitucional nº 108, de 2020)
 
 I - a distribuição dos recursos e de responsabilidades entre o Distrito Federal, os Estados e seus Municípios é assegurada mediante a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza contábil; (Incluído pela Emenda Constitucional nº 108, de 2020)
 
@@ -5102,7 +5461,9 @@ V - promoção humanística, científica e tecnológica do País.
 
 VI - estabelecimento de meta de aplicação de recursos públicos em educação como proporção do produto interno bruto. (Incluído pela Emenda Constitucional nº 59, de 2009)
 
-#### Seção II — DA CULTURA
+#### Seção II
+
+DA CULTURA
 
 **Art. 215.** O Estado garantirá a todos o pleno exercício dos direitos culturais e acesso às fontes da cultura nacional, e apoiará e incentivará a valorização e a difusão das manifestações culturais.
 
@@ -5204,7 +5565,9 @@ IX - sistemas setoriais de cultura. Incluído pela Emenda Constitucional nº 71,
 
 **§ 4º** Os Estados, o Distrito Federal e os Municípios organizarão seus respectivos sistemas de cultura em leis próprias. Incluído pela Emenda Constitucional nº 71, de 2012
 
-#### Seção III — DO DESPORTO
+#### Seção III
+
+DO DESPORTO
 
 **Art. 217.** É dever do Estado fomentar práticas desportivas formais e não-formais, como direito de cada um, observados:
 
@@ -5222,7 +5585,9 @@ IV - a proteção e o incentivo às manifestações desportivas de criação nac
 
 **§ 3º** O Poder Público incentivará o lazer, como forma de promoção social.
 
-### CAPÍTULO IV — DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO
+#### CAPÍTULO IV
+
+DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO
 
 (Redação dada pela Emenda Constitucional nº 85, de 2015)
 
@@ -5254,7 +5619,9 @@ IV - a proteção e o incentivo às manifestações desportivas de criação nac
 
 **§ 2º** Os Estados, o Distrito Federal e os Municípios legislarão concorrentemente sobre suas peculiaridades. (Incluído pela Emenda Constitucional nº 85, de 2015)
 
-### CAPÍTULO V — DA COMUNICAÇÃO SOCIAL
+#### CAPÍTULO V
+
+DA COMUNICAÇÃO SOCIAL
 
 **Art. 220.** A manifestação do pensamento, a criação, a expressão e a informação, sob qualquer forma, processo ou veículo não sofrerão qualquer restrição, observado o disposto nesta Constituição.
 
@@ -5310,7 +5677,9 @@ IV - respeito aos valores éticos e sociais da pessoa e da família.
 
 **Art. 224.** Para os efeitos do disposto neste capítulo, o Congresso Nacional instituirá, como seu órgão auxiliar, o Conselho de Comunicação Social, na forma da lei.
 
-### CAPÍTULO VI — DO MEIO AMBIENTE
+#### CAPÍTULO VI
+
+DO MEIO AMBIENTE
 
 **Art. 225.** Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações.
 
@@ -5344,7 +5713,9 @@ VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrog�
 
 **§ 7º** Para fins do disposto na parte final do inciso VII do § 1º deste artigo, não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais, conforme o § 1º do art. 215 desta Constituição Federal, registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos. (Incluído pela Emenda Constitucional nº 96, de 2017)
 
-### CAPÍTULO VII — Da Família, da Criança, do Adolescente, do Jovem e do Idoso
+#### CAPÍTULO VII
+
+Da Família, da Criança, do Adolescente, do Jovem e do Idoso
 
 (Redação dada Pela Emenda Constitucional nº 65, de 2010)
 
@@ -5416,7 +5787,9 @@ II - o plano nacional de juventude, de duração decenal, visando à articulaç�
 
 **§ 2º** Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos.
 
-### CAPÍTULO VIII — DOS ÍNDIOS
+#### CAPÍTULO VIII
+
+DOS ÍNDIOS
 
 **Art. 231.** São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens. Regulamento
 
@@ -5436,7 +5809,9 @@ II - o plano nacional de juventude, de duração decenal, visando à articulaç�
 
 **Art. 232.** Os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo.
 
-## TÍTULO IX — Das Disposições Constitucionais Gerais
+#### TÍTULO IX
+
+Das Disposições Constitucionais Gerais
 
 **Art. 233.** (Revogado pela Emenda Constitucional nº 28, de 25/05/2000)
 
@@ -5494,7 +5869,7 @@ XI - as despesas orçamentárias com pessoal não poderão ultrapassar cinqüent
 
 **§ 3º** Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição. (Redação dada pela Emenda Constitucional nº 135, de 2024)
 
-**§ 3º-A.** O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
+**§ 3º** -A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
 
 **§ 4º** O financiamento do seguro-desemprego receberá uma contribuição adicional da empresa cujo índice de rotatividade da força de trabalho superar o índice médio da rotatividade do setor, na forma estabelecida por lei.
 
@@ -5538,9 +5913,7 @@ Participantes: Álvaro Dias - Antônio Britto - Bete Mendes - Borges da Silveira
 
 In Memoriam: Alair Ferreira - Antônio Farias - Fábio Lucena - Norberto Schwantes - Virgílio Távora.
 
-Este texto não substitui o publicado no DOU de 5.10.1988
-
-# ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
+ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
 
 **Art. 1º.** O Presidente da República, o Presidente do Supremo Tribunal Federal e os membros do Congresso Nacional prestarão o compromisso de manter, defender e cumprir a Constituição, no ato e na data de sua promulgação.
 
@@ -5752,9 +6125,9 @@ II - pela nomeação dos Ministros que sejam necessários para completar o núme
 
 **§ 9º** Quando não houver juiz federal que conte o tempo mínimo previsto no art. 107, II, da Constituição, a promoção poderá contemplar juiz com menos de cinco anos no exercício do cargo.
 
-**§ 10.** Compete à Justiça Federal julgar as ações nela propostas até a data da promulgação da Constituição, e aos Tribunais Regionais Federais bem como ao Superior Tribunal de Justiça julgar as ações rescisórias das decisões até então proferidas pela Justiça Federal, inclusive daquelas cuja matéria tenha passado à competência de outro ramo do Judiciário.
+**§ 10** . Compete à Justiça Federal julgar as ações nela propostas até a data da promulgação da Constituição, e aos Tribunais Regionais Federais bem como ao Superior Tribunal de Justiça julgar as ações rescisórias das decisões até então proferidas pela Justiça Federal, inclusive daquelas cuja matéria tenha passado à competência de outro ramo do Judiciário.
 
-**§ 11.** São criados, ainda, os seguintes Tribunais Regionais Federais: o da 6ª Região, com sede em Curitiba, Estado do Paraná, e jurisdição nos Estados do Paraná, Santa Catarina e Mato Grosso do Sul; o da 7ª Região, com sede em Belo Horizonte, Estado de Minas Gerais, e jurisdição no Estado de Minas Gerais; o da 8ª Região, com sede em Salvador, Estado da Bahia, e jurisdição nos Estados da Bahia e Sergipe; e o da 9ª Região, com sede em Manaus, Estado do Amazonas, e jurisdição nos Estados do Amazonas, Acre, Rondônia e Roraima. (Incluído pela Emenda Constitucional nº 73, de 2013) (Vide ADIN nº 5017, de 2013)
+**§ 11** . São criados, ainda, os seguintes Tribunais Regionais Federais: o da 6ª Região, com sede em Curitiba, Estado do Paraná, e jurisdição nos Estados do Paraná, Santa Catarina e Mato Grosso do Sul; o da 7ª Região, com sede em Belo Horizonte, Estado de Minas Gerais, e jurisdição no Estado de Minas Gerais; o da 8ª Região, com sede em Salvador, Estado da Bahia, e jurisdição nos Estados da Bahia e Sergipe; e o da 9ª Região, com sede em Manaus, Estado do Amazonas, e jurisdição nos Estados do Amazonas, Acre, Rondônia e Roraima. (Incluído pela Emenda Constitucional nº 73, de 2013) (Vide ADIN nº 5017, de 2013)
 
 **Art. 28.** Os juízes federais de que trata o art. 123, § 2º, da Constituição de 1967, com a redação dada pela Emenda Constitucional nº 7, de 1977, ficam investidos na titularidade de varas na Seção Judiciária para a qual tenham sido nomeados ou designados; na inexistência de vagas, proceder-se-á ao desdobramento das varas existentes.
 
@@ -5808,7 +6181,7 @@ III - o percentual relativo ao Fundo de Participação dos Municípios, a partir
 
 **§ 9º** Até que lei complementar disponha sobre a matéria, as empresas distribuidoras de energia elétrica, na condição de contribuintes ou de substitutos tributários, serão as responsáveis, por ocasião da saída do produto de seus estabelecimentos, ainda que destinado a outra unidade da Federação, pelo pagamento do imposto sobre operações relativas à circulação de mercadorias incidente sobre energia elétrica, desde a produção ou importação até a última operação, calculado o imposto sobre o preço então praticado na operação final e assegurado seu recolhimento ao Estado ou ao Distrito Federal, conforme o local onde deva ocorrer essa operação.
 
-**§ 10.** Enquanto não entrar em vigor a lei prevista no art. 159, I, "c", cuja promulgação se fará até 31 de dezembro de 1989, é assegurada a aplicação dos recursos previstos naquele dispositivo da seguinte maneira:
+**§ 10** . Enquanto não entrar em vigor a lei prevista no art. 159, I, "c", cuja promulgação se fará até 31 de dezembro de 1989, é assegurada a aplicação dos recursos previstos naquele dispositivo da seguinte maneira:
 
 I - seis décimos por cento na Região Norte, através do Banco da Amazônia S.A.;
 
@@ -5816,9 +6189,9 @@ II - um inteiro e oito décimos por cento na Região Nordeste, através do Banco
 
 III - seis décimos por cento na Região Centro-Oeste, através do Banco do Brasil S.A.
 
-**§ 11.** Fica criado, nos termos da lei, o Banco de Desenvolvimento do Centro-Oeste, para dar cumprimento, na referida região, ao que determinam os arts. 159, I, "c", e 192, § 2º, da Constituição.
+**§ 11** . Fica criado, nos termos da lei, o Banco de Desenvolvimento do Centro-Oeste, para dar cumprimento, na referida região, ao que determinam os arts. 159, I, "c", e 192, § 2º, da Constituição.
 
-**§ 12.** A urgência prevista no art. 148, II, não prejudica a cobrança do empréstimo compulsório instituído, em benefício das Centrais Elétricas Brasileiras S.A. (Eletrobrás), pela Lei nº 4.156, de 28 de novembro de 1962, com as alterações posteriores.
+**§ 12** . A urgência prevista no art. 148, II, não prejudica a cobrança do empréstimo compulsório instituído, em benefício das Centrais Elétricas Brasileiras S.A. (Eletrobrás), pela Lei nº 4.156, de 28 de novembro de 1962, com as alterações posteriores.
 
 **Art. 35.** O disposto no art. 165, § 7º, será cumprido de forma progressiva, no prazo de até dez anos, distribuindo-se os recursos entre as regiões macroeconômicas em razão proporcional à população, a partir da situação verificada no biênio 1986-87.
 
@@ -6132,31 +6505,31 @@ VI - outras receitas previstas em lei específica. (Incluído pela Emenda Consti
 
 **Art. 76.** São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) da arrecadação da União relativa às contribuições sociais, sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social, às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou que vierem a ser criadas até a referida data. (Redação dada pela Emenda Constitucional nº 135, de 2024)
 
-**§ 1º** (Revogado). (Redação dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+**§ 1º** (Revogado). (Redação dada pela Emenda constitucional nº 93, de 2016)
 
 **§ 2°** Excetua-se da desvinculação de que trata o caput a arrecadação da contribuição social do salário-educação a que se refere o § 5º do art. 212 da Constituição Federal. (Redação dada pela Emenda Constitucional nº 68, de 2011).
 
-**§ 3º** (Revogado). (Redação dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+**§ 3º** (Revogado). (Redação dada pela Emenda constitucional nº 93, de 2016)
 
 **§ 4º** A desvinculação de que trata o caput não se aplica às receitas das contribuições sociais destinadas ao custeio da seguridade social. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 **§ 5º** A desvinculação de que trata ocaputdeste artigo não opera efeitos sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios. (Incluído pela Emenda Constitucional nº 135, de 2024)
 
-**§ 6º** A desvinculação de que trata ocaputdeste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, e aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013. (Incluído pela Emenda Constitucional nº 135, de 2024)
+**§ 6º** A desvinculação de que trata o caput deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013, e às receitas destinadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal. (Redação dada pela Emenda Constitucional nº 142, de 2026)
 
 **Art. 76-A.** São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-**Parágrafo único.** Excetuam-se da desvinculação de que trata o caput: (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+**Parágrafo único.** Excetuam-se da desvinculação de que trata o caput: (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, os incisos II e III do § 2º do art. 198 e o art. 212 da Constituição Federal; (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, os incisos II e III do § 2º do art. 198 e o art. 212 da Constituição Federal; (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-II - receitas que pertencem aos Municípios decorrentes de transferências previstas na Constituição Federal; (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+II - receitas que pertencem aos Municípios decorrentes de transferências previstas na Constituição Federal; (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-III - receitas de contribuições previdenciárias e de assistência à saúde dos servidores; (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+III - receitas de contribuições previdenciárias e de assistência à saúde dos servidores; (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-IV - demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+IV - demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-V - fundos instituídos pelo Poder Judiciário, pelos Tribunais de Contas, pelo Ministério Público, pelas Defensorias Públicas e pelas Procuradorias-Gerais dos Estados e do Distrito Federal. (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+V - fundos instituídos pelo Poder Judiciário, pelos Tribunais de Contas, pelo Ministério Público, pelas Defensorias Públicas e pelas Procuradorias-Gerais dos Estados e do Distrito Federal. (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
 **Art. 76-B.** São desvinculadas de órgão, fundo ou despesa, até 31 de dezembro de 2032, as receitas dos Municípios relativas a impostos, contribuições, taxas e multas, já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes, de acordo com os seguintes percentuais: (Redação dada pela Emenda Constitucional nº 136, de 2025)
 
@@ -6168,11 +6541,11 @@ II - 30% (trinta por cento), de 1º de janeiro de 2027 a 31 de dezembro de 2032.
 
 I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, o inciso III do § 2º do art. 198 e o art. 212 da Constituição Federal; (Redação dada pela Emenda Constitucional nº 136, de 2025)
 
-II - receitas de contribuições previdenciárias e de assistência à saúde dos servidores; (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+II - receitas de contribuições previdenciárias e de assistência à saúde dos servidores; (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-III - transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+III - transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
-IV - fundos instituídos pelo Tribunal de Contas do Município. (Incluído dada pela Emenda constitucional nº 93, de 2016) Produção de efeitos
+IV - fundos instituídos pelo Tribunal de Contas do Município. (Incluído dada pela Emenda constitucional nº 93, de 2016)
 
 **§ 2º** A cada exercício financeiro, até a data de que trata o caput deste artigo, poderão ser utilizados, exclusivamente para o financiamento de políticas públicas locais de saúde, educação e adaptação às mudanças climáticas, os superávits financeiros, verificados no exercício financeiro imediatamente anterior, dos fundos públicos instituídos pelo Poder Executivo municipal. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
@@ -6214,7 +6587,7 @@ III – no caso dos Municípios e do Distrito Federal, quinze por cento do produ
 
 I – a parcela do produto da arrecadação correspondente a um adicional de oito centésimos por cento, aplicável de 18 de junho de 2000 a 17 de junho de 2002, na alíquota da contribuição social de que trata o art. 75 do Ato das Disposições Constitucionais Transitórias; (Incluído pela Emenda Constitucional nº 31, de 2000)
 
-II – a parcela do produto da arrecadação correspondente a um adicional de cinco pontos percentuais na alíquota do Imposto sobre Produtos Industrializados – IPI, ou do imposto que vier a substituí-lo, incidente sobre produtos supérfluos e aplicável até a extinção do Fundo; (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+II – a parcela do produto da arrecadação correspondente a um adicional de cinco pontos percentuais na alíquota do Imposto sobre Produtos Industrializados – IPI, ou do imposto que vier a substituí-lo, incidente sobre produtos supérfluos e aplicável até a extinção do Fundo; (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 132, de 2023)
 
 III – o produto da arrecadação do imposto de que trata o art. 153, inciso VII, da Constituição; (Incluído pela Emenda Constitucional nº 31, de 2000)
 
@@ -6240,9 +6613,9 @@ VI – outras receitas, a serem definidas na regulamentação do referido Fundo.
 
 **§ 1º** Para o financiamento dos Fundos Estaduais e Distrital, poderá ser criado adicional de até dois pontos percentuais na alíquota do Imposto sobre Circulação de Mercadorias e Serviços - ICMS, sobre os produtos e serviços supérfluos e nas condições definidas na lei complementar de que trata o art. 155, § 2º, XII, da Constituição, não se aplicando, sobre este percentual, o disposto no art. 158, IV, da Constituição. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-**§ 2º** Para o financiamento dos Fundos Municipais, poderá ser criado adicional de até meio ponto percentual na alíquota do Imposto sobre serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos. (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**§ 2º** Para o financiamento dos Fundos Municipais, poderá ser criado adicional de até meio ponto percentual na alíquota do Imposto sobre serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos. (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 132, de 2023)
 
-**Art. 83.** Lei federal definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º . (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+**Art. 83.** Lei federal definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º . (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023)
 
 **Art. 84.** A contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira, prevista nos arts. 74, 75 e 80, I, deste Ato das Disposições Constitucionais Transitórias, será cobrada até 31 de dezembro de 2004. (Incluído pela Emenda Constitucional nº 37, de 2002)
 
@@ -6424,7 +6797,7 @@ VIII - o mecanismo de formação de preço constará nos editais publicados para
 
 IX - a quitação parcial dos precatórios será homologada pelo respectivo Tribunal que o expediu. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 10.** No caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e os §§ 2º e 6º deste artigo: (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 10** . No caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e os §§ 2º e 6º deste artigo: (Incluído pela Emenda Constitucional nº 62, de 2009)
 
 I - haverá o sequestro de quantia nas contas de Estados, Distrito Federal e Municípios devedores, por ordem do Presidente do Tribunal referido no § 4º, até o limite do valor não liberado; (Incluído pela Emenda Constitucional nº 62, de 2009)
 
@@ -6440,27 +6813,27 @@ b) ficará impedida de receber transferências voluntárias; (Incluído pela Eme
 
 V - a União reterá os repasses relativos ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, e os depositará nas contas especiais referidas no § 1º, devendo sua utilização obedecer ao que prescreve o § 5º, ambos deste artigo. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 11.** No caso de precatórios relativos a diversos credores, em litisconsórcio, admite-se o desmembramento do valor, realizado pelo Tribunal de origem do precatório, por credor, e, por este, a habilitação do valor total a que tem direito, não se aplicando, neste caso, a regra do § 3º do art. 100 da Constituição Federal. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 11** . No caso de precatórios relativos a diversos credores, em litisconsórcio, admite-se o desmembramento do valor, realizado pelo Tribunal de origem do precatório, por credor, e, por este, a habilitação do valor total a que tem direito, não se aplicando, neste caso, a regra do § 3º do art. 100 da Constituição Federal. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 12.** Se a lei a que se refere o § 4º do art. 100 não estiver publicada em até 180 (cento e oitenta) dias, contados da data de publicação desta Emenda Constitucional, será considerado, para os fins referidos, em relação a Estados, Distrito Federal e Municípios devedores, omissos na regulamentação, o valor de: (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 12** . Se a lei a que se refere o § 4º do art. 100 não estiver publicada em até 180 (cento e oitenta) dias, contados da data de publicação desta Emenda Constitucional, será considerado, para os fins referidos, em relação a Estados, Distrito Federal e Municípios devedores, omissos na regulamentação, o valor de: (Incluído pela Emenda Constitucional nº 62, de 2009)
 
 I - 40 (quarenta) salários mínimos para Estados e para o Distrito Federal; (Incluído pela Emenda Constitucional nº 62, de 2009)
 
 II - 30 (trinta) salários mínimos para Municípios. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 13.** Enquanto Estados, Distrito Federal e Municípios devedores estiverem realizando pagamentos de precatórios pelo regime especial, não poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e o § 2º deste artigo. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 13** . Enquanto Estados, Distrito Federal e Municípios devedores estiverem realizando pagamentos de precatórios pelo regime especial, não poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e o § 2º deste artigo. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 14.** O regime especial de pagamento de precatório previsto no inciso I do § 1º vigorará enquanto o valor dos precatórios devidos for superior ao valor dos recursos vinculados, nos termos do § 2º, ambos deste artigo, ou pelo prazo fixo de até 15 (quinze) anos, no caso da opção prevista no inciso II do § 1º. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 14** . O regime especial de pagamento de precatório previsto no inciso I do § 1º vigorará enquanto o valor dos precatórios devidos for superior ao valor dos recursos vinculados, nos termos do § 2º, ambos deste artigo, ou pelo prazo fixo de até 15 (quinze) anos, no caso da opção prevista no inciso II do § 1º. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 15.** Os precatórios parcelados na forma do art. 33 ou do art. 78 deste Ato das Disposições Constitucionais Transitórias e ainda pendentes de pagamento ingressarão no regime especial com o valor atualizado das parcelas não pagas relativas a cada precatório, bem como o saldo dos acordos judiciais e extrajudiciais. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 15** . Os precatórios parcelados na forma do art. 33 ou do art. 78 deste Ato das Disposições Constitucionais Transitórias e ainda pendentes de pagamento ingressarão no regime especial com o valor atualizado das parcelas não pagas relativas a cada precatório, bem como o saldo dos acordos judiciais e extrajudiciais. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 16.** A partir de 1º de agosto de 2025, a atualização de valores de requisitórios expedidos contra os Estados, o Distrito Federal e os Municípios, a partir da sua expedição até o efetivo pagamento, será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e, para fins de compensação da mora, desde a expedição, incidirão juros simples de 2% a.a. (dois por cento ao ano), ficando excluída a incidência de juros compensatórios. (Redação dada pela Emenda Constitucional nº 136, de 2025)
+**§ 16** . A partir de 1º de agosto de 2025, a atualização de valores de requisitórios expedidos contra os Estados, o Distrito Federal e os Municípios, a partir da sua expedição até o efetivo pagamento, será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e, para fins de compensação da mora, desde a expedição, incidirão juros simples de 2% a.a. (dois por cento ao ano), ficando excluída a incidência de juros compensatórios. (Redação dada pela Emenda Constitucional nº 136, de 2025)
 
-**§ 16-A.** Caso o índice de atualização e juros calculado nos termos do § 16 deste artigo represente valor superior à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), esta deve ser aplicada em substituição àquele. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 16** -A. Caso o índice de atualização e juros calculado nos termos do § 16 deste artigo represente valor superior à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), esta deve ser aplicada em substituição àquele. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 17.** O valor que exceder o limite previsto no § 2º do art. 100 da Constituição Federal será pago, durante a vigência do regime especial, na forma prevista nos §§ 6º e 7º ou nos incisos I, II e III do § 8° deste artigo, devendo os valores dispendidos para o atendimento do disposto no § 2º do art. 100 da Constituição Federal serem computados para efeito do § 6º deste artigo. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 17** . O valor que exceder o limite previsto no § 2º do art. 100 da Constituição Federal será pago, durante a vigência do regime especial, na forma prevista nos §§ 6º e 7º ou nos incisos I, II e III do § 8° deste artigo, devendo os valores dispendidos para o atendimento do disposto no § 2º do art. 100 da Constituição Federal serem computados para efeito do § 6º deste artigo. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
-**§ 18.** Durante a vigência do regime especial a que se refere este artigo, gozarão também da preferência a que se refere o § 6º os titulares originais de precatórios que tenham completado 60 (sessenta) anos de idade até a data da promulgação desta Emenda Constitucional. (Incluído pela Emenda Constitucional nº 62, de 2009)
+**§ 18** . Durante a vigência do regime especial a que se refere este artigo, gozarão também da preferência a que se refere o § 6º os titulares originais de precatórios que tenham completado 60 (sessenta) anos de idade até a data da promulgação desta Emenda Constitucional. (Incluído pela Emenda Constitucional nº 62, de 2009)
 
 **Art. 98.** O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população. (Incluído pela Emenda Constitucional nº 80, de 2014)
 
@@ -6650,11 +7023,11 @@ V - juros reais de 4% a.a. (quatro por cento ao ano) para os Municípios que nã
 
 **§ 9º** Não serão responsabilizados os Municípios e os respectivos chefes do Poder Executivo que demonstrarem que a inadimplência ocorreu por variações negativas inesperadas e significativas nas receitas ou por incremento nas despesas não decorrentes de decisões próprias do Município ou do respectivo chefe do Poder Executivo. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 10.** As parcelas a que se refere o caput deste artigo serão equivalentes ao saldo da dívida fracionado em até 300 (trezentas) parcelas ou a 1% (um por cento) da média mensal da receita corrente líquida do Município referente ao ano anterior ao do vencimento da parcela, o que resultar na menor prestação. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 10** . As parcelas a que se refere o caput deste artigo serão equivalentes ao saldo da dívida fracionado em até 300 (trezentas) parcelas ou a 1% (um por cento) da média mensal da receita corrente líquida do Município referente ao ano anterior ao do vencimento da parcela, o que resultar na menor prestação. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 11.** Encerrado o prazo do parcelamento, eventual resíduo da dívida não quitado na forma do caput deste artigo poderá ser pago à vista ou parcelado em até 60 (sessenta) prestações mensais, na forma da legislação aplicável à Fazenda Pública federal. (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 11** . Encerrado o prazo do parcelamento, eventual resíduo da dívida não quitado na forma do caput deste artigo poderá ser pago à vista ou parcelado em até 60 (sessenta) prestações mensais, na forma da legislação aplicável à Fazenda Pública federal. (Incluído pela Emenda Constitucional nº 136, de 2025)
 
-**§ 12.** A quitação antecipada de parcela da dívida de que trata o § 3º deste artigo poderá ser realizada por meio dos seguintes instrumentos: (Incluído pela Emenda Constitucional nº 136, de 2025)
+**§ 12** . A quitação antecipada de parcela da dívida de que trata o § 3º deste artigo poderá ser realizada por meio dos seguintes instrumentos: (Incluído pela Emenda Constitucional nº 136, de 2025)
 
 I - transferência de valores em moeda corrente à conta única do Tesouro Nacional, a título de amortização extraordinária do saldo devedor; (Incluído pela Emenda Constitucional nº 136, de 2025)
 
@@ -6848,7 +7221,7 @@ II - no caso do § 5º, proporcionais para as alíquotas de referência federal,
 
 **§ 9º** Nos cálculos das alíquotas de que trata o caput, deverá ser considerada a arrecadação dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, cuja cobrança tenha sido iniciada antes dos períodos de que tratam os incisos I, II e III do caput. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-**§ 10.** O cálculo das alíquotas a que se refere este artigo será realizado com base em propostas encaminhadas pelo Poder Executivo da União e pelo Comitê Gestor do Imposto sobre Bens e Serviços, que deverão fornecer ao Tribunal de Contas da União todos os subsídios necessários, mediante o compartilhamento de dados e informações, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
+**§ 10** . O cálculo das alíquotas a que se refere este artigo será realizado com base em propostas encaminhadas pelo Poder Executivo da União e pelo Comitê Gestor do Imposto sobre Bens e Serviços, que deverão fornecer ao Tribunal de Contas da União todos os subsídios necessários, mediante o compartilhamento de dados e informações, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 **Art. 131.** De 2029 a 2077, o produto da arrecadação dos Estados, do Distrito Federal e dos Municípios com o imposto de que trata o art. 156-A da Constituição Federal será distribuído a esses entes federativos conforme o disposto neste artigo. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
@@ -6963,6 +7336,20 @@ IV - a contribuição instituída nos termos do caput será extinta em 31 de dez
 **Art. 137.** Os saldos financeiros dos recursos transferidos pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social, para enfrentamento da pandemia de Covid-19 no período de 2020 a 2022, aos fundos de saúde e assistência social estaduais, municipais e do Distrito Federal poderão ser aplicados, até 31 de dezembro de 2024, para o custeio de ações e serviços públicos de saúde e de assistência social, observadas, respectivamente, as diretrizes emanadas do Sistema Único de Saúde e do Sistema Único de Assistência Social. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 **Art. 138.** Até 2032, qualquer criação, alteração ou prorrogação de vinculação legal ou constitucional de receitas a despesas, inclusive na hipótese de aplicação mínima de montante de recursos, não poderá resultar em crescimento anual da respectiva despesa primária superior à variação do limite de despesas primárias, na forma prevista na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022. (Incluído pela Emenda Constitucional nº 135, de 2024)
+
+**Art. 139.** É vedada: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+I - a imposição de quaisquer limites à execução da programação orçamentária e financeira relativa às fontes vinculadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal e ao Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal (Funapol), de que trata a Lei Complementar nº 89, de 18 de fevereiro de 1997, exceto quando houver frustração na arrecadação das receitas correspondentes; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+II - a alocação orçamentária dos valores provenientes de fontes vinculadas aos fundos a que se refere o inciso I deste caput em reservas de contingência de natureza primária ou financeira; e (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+III - a transposição dos recursos dos fundos a que se refere o inciso I deste caput, inclusive equivalentes em âmbito estadual e distrital, para o Tesouro do respectivo ente federativo, ficando o saldo creditado à conta do próprio fundo ao final do exercício. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**Art. 140.** Em cada exercício, o montante equivalente a 10% (dez por cento) do superávit financeiro do Fundo Social, de que trata a Lei nº 12.351, de 22 de dezembro de 2010, apurado até 31 de dezembro do exercício anterior, será destinado aos fundos de que trata o § 11 do art. 144 da Constituição Federal na modalidade não reembolsável. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 1º** Aplica-se ao montante de que trata o caput deste artigo a transferência obrigatória prevista no § 12 do art. 144 da Constituição Federal. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+**§ 2º** O disposto no caput deste artigo entrará em vigor à proporção de 1/3 (um terço) ao ano, a partir do exercício de 2027, atingindo sua integralidade no exercício de 2029. (Incluído pela Emenda Constitucional nº 142, de 2026)
 
 Brasília, 5 de outubro de 1988.
 

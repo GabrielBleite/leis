@@ -1,40 +1,26 @@
-# Legislação brasileira em Markdown
+# Legislação brasileira em Markdown — versão atualizada
 
-![Apoie o projeto — R$ 350,00 / R$ 5.000,00 (7%). Apoio via Pix para OCR e armazenamento.](assets/apoie-o-projeto.svg)
-
-> [!IMPORTANT]
-> **Apoie o projeto via Pix · R$ 350,00 / R$ 5.000,00 (7%)**
+> [!NOTE]
+> Esta é uma versão **mantida e atualizada toda semana** do acervo
+> [ctresb/leis](https://github.com/ctresb/leis), criado por João Davi Souza Nascimento (licença MIT).
+> O projeto original parou de receber leis novas no fim de outubro de 2026. Aqui, a **legislação
+> federal** passa a ser atualizada semanalmente com o texto compilado do Planalto: normas novas,
+> alterações e revogações.
 >
-> Estou ficando sem espaço de armazenamento para continuar o projeto. Seu apoio vai ajudar
-> a ampliar o armazenamento do acervo, melhorar o OCR dos documentos e dar continuidade ao trabalho.
->
-> Quem apoiar será incluído na **seção de apoiadores**, com o primeiro nome que aparecer no Pix.
+> - **Para usar com uma IA** (ChatGPT, Claude, Gemini etc.): passe o link deste repositório e peça
+>   para ela seguir o **[PARA-IAS.md](PARA-IAS.md)**, que explica como achar e ler cada norma
+>   sem baixar os 8 GB.
+> - **O que mudou e quando:** [`atualizacao/relatorios/`](atualizacao/relatorios/); como a atualização funciona:
+>   [`atualizacao/README.md`](atualizacao/README.md).
+> - **Índices** por pasta, com número, data e ementa das normas federais: [`indices/`](indices/).
 
-<p align="center">
-  <a href="assets/apoio-pix.jpeg"><img src="assets/apoio-pix.jpeg" width="360" alt="QR Code Pix para apoiar o projeto. Recebedor: João Davi Souza Nascimento. Chave: itau@joaodavisn.com." /></a>
-</p>
+**Situação em 06/12/2026**:
+- Federal: em dia. 153 normas atualizadas em relação ao projeto original, entre elas a Constituição
+  com a EC 142/2026, o Código Civil sem os artigos de seguro revogados pela Lei 15.040/2024, a LGPD e a
+  LC 214/2025 (reforma tributária), que estava sem os artigos.
+- Estaduais, municipais, reguladores, jurisprudência e tratados: como no projeto original, até
+  outubro de 2026.
 
-**Chave Pix:** `itau@joaodavisn.com`
-
-**Recebedor:** João Davi Souza Nascimento
-
-### Por que preciso de mais armazenamento?
-
-Em **1º de novembro de 2026**, a pasta local do projeto já ocupa **133,8 GB**, como mostra
-a captura abaixo. Esse volume tende a crescer: para continuar convertendo os documentos
-para Markdown e processando o OCR, é necessário manter os arquivos originais, além dos
-textos convertidos. Conforme novas fontes e normas entram no acervo, a necessidade de
-armazenamento também aumenta.
-
-![Uso de armazenamento da pasta local do projeto em 1º de novembro de 2026: 133,8 GB, distribuídos entre normas estaduais, municipais, reguladores, federais e outros arquivos.](assets/armazenamento-2026-11-01.png)
-
-### Apoiadores
-
-Obrigado a quem ajuda a manter o projeto em andamento!
-
-- Marcondes Bezerra
-
----
 
 A Constituição Federal e normas federais, estaduais, distritais e municipais, convertidas de
 fontes oficiais para Markdown, com cabeçalho estruturado e link para a origem de cada texto.
