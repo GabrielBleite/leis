@@ -313,6 +313,8 @@ def main():
                     ac.gravar(caminho, md)
                 gravados[caminho] = md
                 rel["alteradas"].append(f"{titulo}: {antigo}→{na} artigos (por {info['por']})")
+        else:
+            rel["alteradas_sem_mudanca"].append(f"{fm.get('titulo') or caminho} (Planalto sem página; tentar de novo)")
         if idade >= 7 * SEMANAS_PENDENTE:
             estado["pendentes"].pop(urn)
 
