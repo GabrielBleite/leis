@@ -9,6 +9,9 @@ Uso:
         tudo num único commit direto no ramo (--ramo, padrão main). Precisa do `gh` autenticado.
     python3 -I atualizacao/atualizar.py [--anos ...] [--simular]
         na raiz de um clone: lê e grava no disco; o commit fica com quem chama.
+    python3 -I atualizacao/atualizar.py --git [--ramo main]
+        num clone parcial SEM checkout do acervo (a rotina da nuvem): lê os objetos do git e publica
+        com `git push`, montando o commit sem índice. Use onde o proxy bloqueia a API de escrita.
 
 O que faz:
 1. normas NOVAS: tudo o que o Senado lista no(s) ano(s) e ainda não tem arquivo;
@@ -26,7 +29,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import planalto2md as p2m  # noqa: E402
 import gerar_indices as gi  # noqa: E402
-from acervo import Disco, GitHub  # noqa: E402
+from acervo import Disco, Git, GitHub  # noqa: E402
 
 UA = "Mozilla/5.0 (atualizacao-leis; +https://github.com/GabrielBleite/leis)"
 P = "https://www.planalto.gov.br/ccivil_03/"
@@ -224,11 +227,17 @@ def main():
     ap.add_argument("--anos", default=",".join(map(str, padrao)))
     ap.add_argument("--simular", action="store_true", help="não grava nada")
     ap.add_argument("--github", metavar="DONO/REPO", help="trabalha direto no GitHub, sem clone")
-    ap.add_argument("--ramo", default="main", help="ramo onde publicar no modo --github")
+    ap.add_argument("--git", action="store_true", help="clone parcial sem checkout; publica com git push")
+    ap.add_argument("--ramo", default="main", help="ramo onde publicar nos modos --github e --git")
     a = ap.parse_args()
     anos = [int(x) for x in a.anos.split(",")]
     if a.github:
         ac = GitHub(a.github, a.ramo)
+    elif a.git:
+        ac = Git(".", ramo=a.ramo)
+        url = subprocess.run(["git", "remote", "get-url", "origin"], capture_output=True, text=True).stdout
+        m = re.search(r"github\.com[/:]([^/]+/[^/.\s]+)", url)
+        a.github_link = m.group(1) if m else None
     else:
         if not os.path.isdir("federal") or not os.path.exists("constituicao.md"):
             sys.exit("rode na raiz do repositório (com federal/ no disco) ou use --github DONO/REPO")
@@ -318,13 +327,20 @@ def main():
                           ("alteradas_sem_mudanca", "Alteradas ainda sem mudança no Planalto"),
                           ("nao_encontradas", "Alteradas que não existem no acervo")]:
             linhas += [f"## {titulo} ({len(rel[k])})", ""] + [f"- {x}" for x in rel[k]] + [""]
-        ac.gravar(f"atualizacao/relatorios/{hoje.isoformat()}.md", "\n".join(linhas))
+        rel_p = f"atualizacao/relatorios/{hoje.isoformat()}.md"
+        anterior = ac.ler(rel_p)  # segunda execução no mesmo dia: acrescenta em vez de apagar
+        texto = "\n".join(linhas)
+        if anterior:
+            texto = anterior.rstrip("\n") + "\n\n---\n\n" + texto.replace(
+                f"# Atualização de {hoje.isoformat()}", f"# Nova execução em {hoje.isoformat()}", 1)
+        ac.gravar(rel_p, texto)
     commit = None
-    if not a.simular and (rel["novas"] or rel["alteradas"] or a.github):
+    if not a.simular and (rel["novas"] or rel["alteradas"] or a.github or a.git):
         commit = ac.publicar(f"atualiza legislação federal ({hoje.isoformat()})")
     resumo = {k: len(v) for k, v in rel.items()} | {"pendentes": len(estado["pendentes"])}
     if commit:
-        resumo["commit"] = f"https://github.com/{a.github}/commit/{commit}"
+        repo = a.github or getattr(a, "github_link", None)
+        resumo["commit"] = f"https://github.com/{repo}/commit/{commit}" if repo else commit
     print(json.dumps(resumo, ensure_ascii=False))
 
 

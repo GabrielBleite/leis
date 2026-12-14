@@ -35,6 +35,91 @@ class ErroGitHub(RuntimeError):
     pass
 
 
+class Git:
+    """Clone parcial sem checkout do acervo (é o caso da nuvem): lê objetos com `git cat-file` e
+    publica montando as árvores sem índice nem working tree (hash-object -> mktree -> commit-tree)
+    e enviando com `git push`, sem force. Serve onde o proxy aceita push mas não a API de escrita."""
+
+    def __init__(self, raiz=".", remoto="origin", ramo="main"):
+        self.raiz, self.remoto, self.ramo = raiz, remoto, ramo
+        self.base = self._topo()
+        self.novos = {}
+
+    def _git(self, *args, entrada=None):
+        r = subprocess.run(["git", "-C", self.raiz, *args], input=entrada, capture_output=True)
+        if r.returncode != 0:
+            raise ErroGitHub(f"git {' '.join(args[:2])}: {r.stderr.decode('utf-8', 'replace').strip()[:300]}")
+        return r.stdout
+
+    def _topo(self):
+        for ramo in dict.fromkeys([self.ramo, "main"]):  # ramo de teste ainda inexistente: parte do main
+            ref = f"refs/remotes/{self.remoto}/{ramo}"
+            try:
+                self._git("fetch", "-q", self.remoto, f"+refs/heads/{ramo}:{ref}")
+                return self._git("rev-parse", ref).decode().strip()
+            except ErroGitHub:
+                if ramo == "main":
+                    raise
+
+    def ler(self, caminho):
+        if caminho in self.novos:
+            return self.novos[caminho]
+        try:
+            return self._git("cat-file", "blob", f"{self.base}:{caminho}").decode("utf-8")
+        except ErroGitHub:
+            return None
+
+    def gravar(self, caminho, texto):
+        self.novos[caminho] = texto
+
+    def _arvore(self, base, mudancas):
+        entradas = {}
+        if base:
+            for item in self._git("ls-tree", "-z", base).split(b"\0"):
+                if item:
+                    meta, nome = item.split(b"\t", 1)
+                    entradas[nome] = meta
+        for nome, v in mudancas.items():
+            chave = nome.encode("utf-8")
+            if isinstance(v, dict):
+                atual = entradas.get(chave, b"").split()
+                sub = atual[2].decode() if len(atual) == 3 and atual[1] == b"tree" else None
+                entradas[chave] = b"040000 tree " + self._arvore(sub, v).encode()
+            else:
+                entradas[chave] = b"100644 blob " + v.encode()
+        dados = b"".join(meta + b"\t" + nome + b"\0" for nome, meta in entradas.items())
+        return self._git("mktree", "-z", "--missing", entrada=dados).decode().strip()
+
+    def publicar(self, mensagem):
+        if not self.novos:
+            return None
+        arvore_mud = {}
+        for caminho, texto in self.novos.items():
+            blob = self._git("hash-object", "-w", "--stdin", entrada=texto.encode("utf-8")).decode().strip()
+            *pastas, nome = caminho.split("/")
+            no = arvore_mud
+            for p in pastas:
+                no = no.setdefault(p, {})
+            no[nome] = blob
+        for _ in range(3):
+            topo = self._topo()
+            if topo != self.base:
+                mexidos = set(self._git("diff", "--name-only", "-z", self.base, topo).decode("utf-8").split("\0"))
+                if mexidos & set(self.novos):
+                    raise ErroGitHub(f"o ramo {self.ramo} mudou nos mesmos arquivos durante a execução; "
+                                     "rode de novo")
+            arvore = self._arvore(self._git("rev-parse", f"{topo}^{{tree}}").decode().strip(), arvore_mud)
+            commit = self._git("commit-tree", arvore, "-p", topo, entrada=mensagem.encode("utf-8")).decode().strip()
+            try:
+                self._git("push", "-q", self.remoto, f"{commit}:refs/heads/{self.ramo}")
+                self.base, self.novos = commit, {}
+                return commit
+            except ErroGitHub as e:
+                if "rejected" not in str(e) and "fetch first" not in str(e) and "non-fast-forward" not in str(e):
+                    raise
+        raise ErroGitHub("não consegui enviar o commit depois de 3 tentativas")
+
+
 class GitHub:
     def __init__(self, repo, ramo="main", base_ramo="main"):
         self.repo, self.ramo = repo, ramo

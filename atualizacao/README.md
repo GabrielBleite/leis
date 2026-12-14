@@ -24,6 +24,16 @@ python3 -I atualizacao/atualizar.py --github GabrielBleite/leis             # gr
 python3 -I atualizacao/atualizar.py --github GabrielBleite/leis --ramo teste   # publica num ramo de teste
 ```
 
+Na nuvem do Claude Code o proxy bloqueia a API de escrita do GitHub, mas aceita `git push`. Por isso a
+rotina roda num clone parcial sem checkout (cerca de 45 MB) com `--git`: lê os objetos pelo git e monta o
+commit sem índice nem working tree (`hash-object`, `mktree --missing`, `commit-tree`, `push`):
+
+```bash
+git clone --filter=blob:none --no-checkout --depth 1 https://github.com/GabrielBleite/leis.git
+cd leis && git checkout HEAD -- atualizacao   # só os scripts
+python3 -I atualizacao/atualizar.py --git
+```
+
 Com um clone (o repositório inteiro tem 8 GB; basta um clone parcial), o mesmo script lê e grava
 no disco e não faz commit:
 
