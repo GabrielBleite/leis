@@ -3,8 +3,12 @@
 Fontes: lista de normas do Senado (dados abertos), relações "altera" do normas.leg.br
 e o texto compilado do Planalto (convertido por planalto2md.py).
 
-Uso, na raiz do repositório (com federal/ e constituicao.md no disco):
-    python3 -I atualizacao/atualizar.py [--anos 2026,2027] [--simular]
+Uso:
+    python3 -I atualizacao/atualizar.py --github GabrielBleite/leis [--anos 2026,2027] [--simular]
+        sem clone: lê pela API do GitHub só os índices, o estado e as normas alteradas, e publica
+        tudo num único commit direto no ramo (--ramo, padrão main). Precisa do `gh` autenticado.
+    python3 -I atualizacao/atualizar.py [--anos ...] [--simular]
+        na raiz de um clone: lê e grava no disco; o commit fica com quem chama.
 
 O que faz:
 1. normas NOVAS: tudo o que o Senado lista no(s) ano(s) e ainda não tem arquivo;
@@ -12,16 +16,17 @@ O que faz:
    atualizacao/estado.json e são rebaixadas do Planalto por até 5 semanas, porque o
    Planalto leva dias para compilar a alteração; só é gravada se o texto mudou e
    passou nas conferências;
-3. regenera os índices das pastas tocadas (gerar_indices.py);
+3. atualiza as linhas dos índices (indices/federal/<pasta>/<ano>.tsv e indices/federal.tsv);
 4. escreve atualizacao/relatorios/AAAA-MM-DD.md e imprime um resumo JSON na última linha.
-Não faz commit: quem chama decide.
+No modo --github faz o commit; no modo disco, quem chama decide.
 """
-import argparse, datetime as dt, glob, json, os, re, subprocess, sys, tempfile, time, urllib.request
+import argparse, collections, datetime as dt, json, os, re, subprocess, sys, tempfile, time, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import planalto2md as p2m  # noqa: E402
-import gerar_indices  # noqa: E402
+import gerar_indices as gi  # noqa: E402
+from acervo import Disco, GitHub  # noqa: E402
 
 UA = "Mozilla/5.0 (atualizacao-leis; +https://github.com/GabrielBleite/leis)"
 P = "https://www.planalto.gov.br/ccivil_03/"
@@ -129,8 +134,7 @@ def alteradas_por(tipo_urn, data, n):
     return sorted(urns)
 
 
-def ler_fm(caminho):
-    t = open(caminho, encoding="utf-8").read()
+def ler_fm(t):
     if not t.startswith("---\n"):
         return {}, t
     fm, corpo = t[4:].split("\n---\n", 1)
@@ -151,7 +155,56 @@ def n_artigos(corpo):
     return len(re.findall(r"^\*\*Art\.", corpo, re.M))
 
 
-def caminho_por_urn(urn):
+_INDICES = {}
+
+
+def arquivos(ac, pasta):
+    """Linhas do índice de uma pasta (ex.: federal/leis-ordinarias/2026), por nome de arquivo."""
+    if pasta not in _INDICES:
+        t = ac.ler(f"indices/{pasta}.tsv")
+        _INDICES[pasta] = {ln.split("\t", 1)[0]: ln for ln in (t.splitlines()[1:] if t else []) if ln}
+    return _INDICES[pasta]
+
+
+def achar(ac, pasta, ano, pref, n):
+    nomes = sorted(x for x in arquivos(ac, f"federal/{pasta}/{ano}") if x.startswith(f"{pref}-{n}-"))
+    return f"federal/{pasta}/{ano}/{nomes[0]}" if nomes else None
+
+
+def atualizar_indices(ac, gravados):
+    """Regrava só as linhas das normas gravadas e a contagem por pasta em indices/federal.tsv."""
+    por_pasta = collections.defaultdict(dict)
+    for caminho, md in gravados.items():
+        if caminho.startswith("federal/"):
+            pasta, nome = caminho.rsplit("/", 1)
+            por_pasta[pasta][nome] = md
+    if not por_pasta:
+        return
+    for pasta, arqs in por_pasta.items():
+        linhas = arquivos(ac, pasta)
+        for nome, md in arqs.items():
+            fm, _ = ler_fm(md)
+            ementa = gi.limpa(fm.get("ementa", ""))
+            if len(ementa) > 300:
+                ementa = ementa[:297] + "..."
+            linhas[nome] = "\t".join([nome, gi.limpa(fm.get("numero", "")), gi.limpa(fm.get("data", "")),
+                                      gi.limpa(fm.get("titulo", "")), ementa])
+        ordem = sorted(linhas, key=gi.chave_ordem)
+        ac.gravar(f"indices/{pasta}.tsv", "\n".join(["arquivo\tnumero\tdata\ttitulo\tementa"]
+                                                    + [linhas[k] for k in ordem]) + "\n")
+    t = ac.ler("indices/federal.tsv") or ""
+    cont = {}
+    for ln in t.splitlines()[1:]:
+        if ln:
+            p, q, _ = ln.split("\t")
+            cont[p] = int(q)
+    for pasta in por_pasta:
+        cont[pasta] = len(arquivos(ac, pasta))
+    ac.gravar("indices/federal.tsv", "\n".join(["pasta\tquantidade\tindice"]
+                                               + [f"{p}\t{cont[p]}\tindices/{p}.tsv" for p in sorted(cont)]) + "\n")
+
+
+def caminho_por_urn(urn, ac):
     m = re.match(r"urn:lex:br:federal:([\w.]+):(\d{4})-(\d\d)-(\d\d);(\d+)", urn)
     if not m:
         return None, None
@@ -161,8 +214,7 @@ def caminho_por_urn(urn):
     if tipo_urn not in URN_PASTA:
         return None, None
     pasta, pref = URN_PASTA[tipo_urn][:2]
-    achados = sorted(glob.glob(f"federal/{pasta}/{ano}/{pref}-{n}-*.md"))
-    return (achados[0] if achados else None), (tipo_urn, n, ano)
+    return achar(ac, pasta, ano, pref, n), (tipo_urn, n, ano)
 
 
 def main():
@@ -171,16 +223,22 @@ def main():
     padrao = [hoje.year - 1, hoje.year] if hoje.timetuple().tm_yday <= 45 else [hoje.year]
     ap.add_argument("--anos", default=",".join(map(str, padrao)))
     ap.add_argument("--simular", action="store_true", help="não grava nada")
+    ap.add_argument("--github", metavar="DONO/REPO", help="trabalha direto no GitHub, sem clone")
+    ap.add_argument("--ramo", default="main", help="ramo onde publicar no modo --github")
     a = ap.parse_args()
     anos = [int(x) for x in a.anos.split(",")]
-    if not os.path.isdir("federal") or not os.path.exists("constituicao.md"):
-        sys.exit("rode na raiz do repositório, com federal/ e constituicao.md no disco")
+    if a.github:
+        ac = GitHub(a.github, a.ramo)
+    else:
+        if not os.path.isdir("federal") or not os.path.exists("constituicao.md"):
+            sys.exit("rode na raiz do repositório (com federal/ no disco) ou use --github DONO/REPO")
+        ac = Disco()
 
-    estado_p = os.path.join(AQUI, "estado.json")
-    estado = json.load(open(estado_p, encoding="utf-8")) if os.path.exists(estado_p) else {"pendentes": {}}
+    estado_txt = ac.ler("atualizacao/estado.json")
+    estado = json.loads(estado_txt) if estado_txt else {"pendentes": {}}
+    gravados = {}
     rel = {"novas": [], "novas_sem_texto": [], "alteradas": [], "alteradas_sem_mudanca": [],
            "rejeitadas": [], "nao_encontradas": []}
-    tocadas = set()
     tmp = tempfile.mkdtemp(prefix="leis-")
 
     # 1. normas novas
@@ -191,7 +249,7 @@ def main():
                 if not n.isdigit() or not d.get("dataassinatura"):
                     continue
                 data = "-".join(reversed(d["dataassinatura"].split("/")))
-                if glob.glob(f"federal/{pasta}/{ano}/{pref}-{n}-*.md"):
+                if achar(ac, pasta, ano, pref, n):
                     continue
                 destino = f"federal/{pasta}/{ano}/{pref}-{n}-{data}.md"
                 num_fmt = f"{int(n):,}".replace(",", ".") if t in ("LEI", "DEC", "MPV") else n
@@ -202,11 +260,10 @@ def main():
                     continue
                 corpo, na = p2m.converter(raw, titulo)
                 urn = f"urn:lex:br:federal:{turn}:{data};{n}"
+                md = p2m.frontmatter(titulo, tipo, n, data, (d.get("ementa") or "").strip(), urn, url) + corpo
                 if not a.simular:
-                    os.makedirs(os.path.dirname(destino), exist_ok=True)
-                    md = p2m.frontmatter(titulo, tipo, n, data, (d.get("ementa") or "").strip(), urn, url) + corpo
-                    open(destino, "w", encoding="utf-8", newline="\n").write(md)
-                tocadas.add(os.path.dirname(destino))
+                    ac.gravar(destino, md)
+                gravados[destino] = md
                 rel["novas"].append(f"{titulo}: {na} artigos ({destino})")
                 if t != "DEC":
                     for alvo in alteradas_por(turn, data, n):
@@ -215,12 +272,17 @@ def main():
     # 2. normas alteradas (pendentes, inclusive de semanas anteriores)
     for urn, info in sorted(estado["pendentes"].items()):
         idade = (hoje - dt.date.fromisoformat(info["desde"])).days
-        caminho, chave = caminho_por_urn(urn)
+        caminho, chave = caminho_por_urn(urn, ac)
         if not caminho:
             rel["nao_encontradas"].append(f"{urn} (alterada por {info['por']})")
             estado["pendentes"].pop(urn)
             continue
-        fm, corpo_antigo = ler_fm(caminho)
+        texto_antigo = ac.ler(caminho)
+        if texto_antigo is None:
+            rel["nao_encontradas"].append(f"{urn} (índice aponta {caminho}, mas o arquivo não existe)")
+            estado["pendentes"].pop(urn)
+            continue
+        fm, corpo_antigo = ler_fm(texto_antigo)
         if chave[0] == "constituicao":
             urls = [P + "constituicao/constituicaocompilado.htm"]
         else:
@@ -236,20 +298,19 @@ def main():
                 rel["rejeitadas"].append(f"{titulo}: {antigo}→{na} artigos, {len(corpo_antigo)}→{len(corpo)} "
                                          "caracteres; mantida a versão anterior")
             else:
+                md = p2m.frontmatter(titulo, fm.get("tipo", ""), fm.get("numero", ""), fm.get("data", ""),
+                                     fm.get("ementa", ""), fm.get("urn", urn), url) + corpo
                 if not a.simular:
-                    md = p2m.frontmatter(titulo, fm.get("tipo", ""), fm.get("numero", ""), fm.get("data", ""),
-                                         fm.get("ementa", ""), fm.get("urn", urn), url) + corpo
-                    open(caminho, "w", encoding="utf-8", newline="\n").write(md)
-                tocadas.add(os.path.dirname(caminho) or ".")
+                    ac.gravar(caminho, md)
+                gravados[caminho] = md
                 rel["alteradas"].append(f"{titulo}: {antigo}→{na} artigos (por {info['por']})")
         if idade >= 7 * SEMANAS_PENDENTE:
             estado["pendentes"].pop(urn)
 
     # 3. índices e estado
     if not a.simular:
-        gerar_indices.atualizar_federal(sorted(p for p in tocadas if p.startswith("federal/")))
-        json.dump(estado, open(estado_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
-        os.makedirs(os.path.join(AQUI, "relatorios"), exist_ok=True)
+        atualizar_indices(ac, gravados)
+        ac.gravar("atualizacao/estado.json", json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True))
         linhas = [f"# Atualização de {hoje.isoformat()}", ""]
         for k, titulo in [("novas", "Normas novas"), ("alteradas", "Normas alteradas (texto regravado)"),
                           ("rejeitadas", "Rejeitadas pelas conferências (precisam de olho humano)"),
@@ -257,10 +318,14 @@ def main():
                           ("alteradas_sem_mudanca", "Alteradas ainda sem mudança no Planalto"),
                           ("nao_encontradas", "Alteradas que não existem no acervo")]:
             linhas += [f"## {titulo} ({len(rel[k])})", ""] + [f"- {x}" for x in rel[k]] + [""]
-        open(os.path.join(AQUI, "relatorios", f"{hoje.isoformat()}.md"), "w", encoding="utf-8",
-             newline="\n").write("\n".join(linhas))
-    print(json.dumps({k: len(v) for k, v in rel.items()} | {"pendentes": len(estado["pendentes"])},
-                     ensure_ascii=False))
+        ac.gravar(f"atualizacao/relatorios/{hoje.isoformat()}.md", "\n".join(linhas))
+    commit = None
+    if not a.simular and (rel["novas"] or rel["alteradas"] or a.github):
+        commit = ac.publicar(f"atualiza legislação federal ({hoje.isoformat()})")
+    resumo = {k: len(v) for k, v in rel.items()} | {"pendentes": len(estado["pendentes"])}
+    if commit:
+        resumo["commit"] = f"https://github.com/{a.github}/commit/{commit}"
+    print(json.dumps(resumo, ensure_ascii=False))
 
 
 if __name__ == "__main__":

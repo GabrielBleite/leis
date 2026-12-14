@@ -6,26 +6,36 @@ scripts de `scripts/` do projeto original.
 | Arquivo | Papel |
 |---|---|
 | `atualizar.py` | Rotina da semana: busca as normas novas no Senado, descobre o que elas alteram (normas.leg.br), baixa o texto compilado do Planalto, converte, confere e grava. |
+| `acervo.py` | Onde ler e gravar: direto no GitHub (sem clone, um commit por execução) ou num clone local. |
 | `planalto2md.py` | Converte uma página do Planalto em Markdown, removendo o texto tachado (redação revogada). |
-| `gerar_indices.py` | Gera `indices/`; `--tudo` refaz todos os índices. |
+| `gerar_indices.py` | `--tudo` refaz todos os índices a partir de um clone (a rotina semanal só atualiza as linhas que mudaram). |
 | `estado.json` | Normas alteradas que ainda estão sendo reconferidas: o Planalto leva dias para compilar uma alteração, então cada uma é rebaixada por até 5 semanas. |
 | `relatorios/AAAA-MM-DD.md` | O que entrou, o que mudou e o que foi rejeitado em cada execução. |
 
 ## Rodar
 
-Não clone o repositório inteiro (8 GB). Um clone parcial só com o federal basta:
+Sem clone (é como a rotina da nuvem roda): o script lê pela API do GitHub só o que precisa (índices
+da pasta e do ano, `estado.json` e as normas alteradas) e publica tudo num único commit direto no
+`main`. Precisa só destes scripts e do `gh` autenticado com permissão de escrita.
+
+```bash
+python3 -I atualizacao/atualizar.py --github GabrielBleite/leis --simular   # só mostra o resumo
+python3 -I atualizacao/atualizar.py --github GabrielBleite/leis             # grava e faz o commit
+python3 -I atualizacao/atualizar.py --github GabrielBleite/leis --ramo teste   # publica num ramo de teste
+```
+
+Com um clone (o repositório inteiro tem 8 GB; basta um clone parcial), o mesmo script lê e grava
+no disco e não faz commit:
 
 ```bash
 git clone --filter=blob:none --sparse https://github.com/GabrielBleite/leis.git
 cd leis
 git sparse-checkout set --no-cone '/*.md' '/LICENSE' '/federal/' '/indices/federal*' '/atualizacao/'
-python3 -I atualizacao/atualizar.py            # ou --simular para não gravar
-git add -A federal constituicao.md indices atualizacao
-git commit -m "atualiza legislação federal (AAAA-MM-DD)"
+python3 -I atualizacao/atualizar.py
 ```
 
-`git sparse-checkout` com `--no-cone` aceita padrões: baixa só os arquivos que casam, e o resto
-do histórico continua no servidor.
+Se outro commit mexer nos mesmos arquivos durante a execução, a publicação é recusada. Nesse caso,
+basta rodar de novo.
 
 ## Conferências antes de gravar
 
