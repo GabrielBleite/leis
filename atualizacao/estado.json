@@ -4,6 +4,22 @@
    "desde": "2026-12-19",
    "por": "Emenda Constitucional nº 143 de 11/12/2026"
   },
+  "urn:lex:br:federal:decreto.lei:1943-05-01;5452": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.601 de 28/12/2026"
+  },
+  "urn:lex:br:federal:decreto.lei:1966-11-18;37": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.621 de 29/12/2026"
+  },
+  "urn:lex:br:federal:decreto.lei:1969-07-02;666": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.621 de 29/12/2026"
+  },
+  "urn:lex:br:federal:decreto:2018-11-22;9580": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.621 de 29/12/2026"
+  },
   "urn:lex:br:federal:lei.complementar:2000-05-04;101": {
    "desde": "2026-12-13",
    "por": "Lei Complementar nº 240 de 04/12/2026"
@@ -20,9 +36,21 @@
    "desde": "2026-12-26",
    "por": "Lei Complementar nº 242 de 18/12/2026"
   },
+  "urn:lex:br:federal:lei:1966-10-25;5172": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.621 de 29/12/2026"
+  },
+  "urn:lex:br:federal:lei:1990-07-13;8069": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.619 de 29/12/2026"
+  },
   "urn:lex:br:federal:lei:1990-09-19;8080": {
    "desde": "2026-12-13",
    "por": "Lei nº 15.571 de 04/12/2026"
+  },
+  "urn:lex:br:federal:lei:1991-07-24;8212": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.601 de 28/12/2026"
   },
   "urn:lex:br:federal:lei:1993-06-25;8668": {
    "desde": "2026-12-19",
@@ -44,17 +72,45 @@
    "desde": "2026-12-13",
    "por": "Lei Complementar nº 240 de 04/12/2026"
   },
+  "urn:lex:br:federal:lei:2003-10-01;10741": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.619 de 29/12/2026"
+  },
+  "urn:lex:br:federal:lei:2007-05-31;11482": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.599 de 28/12/2026"
+  },
   "urn:lex:br:federal:lei:2015-01-19;13097": {
    "desde": "2026-12-19",
    "por": "Lei nº 15.588 de 15/12/2026"
+  },
+  "urn:lex:br:federal:lei:2015-07-06;13146": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.619 de 29/12/2026"
+  },
+  "urn:lex:br:federal:lei:2017-09-21;13483": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.617 de 29/12/2026"
   },
   "urn:lex:br:federal:lei:2018-12-12;13756": {
    "desde": "2026-12-13",
    "por": "Medida Provisória nº 1.407 de 10/12/2026"
   },
+  "urn:lex:br:federal:lei:2019-03-16;13812": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.619 de 29/12/2026"
+  },
+  "urn:lex:br:federal:lei:2021-06-10;14172": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.611 de 28/12/2026"
+  },
   "urn:lex:br:federal:lei:2022-11-16;14467": {
    "desde": "2026-12-19",
    "por": "Lei nº 15.588 de 15/12/2026"
+  },
+  "urn:lex:br:federal:lei:2023-06-14;14596": {
+   "desde": "2027-01-02",
+   "por": "Lei nº 15.621 de 29/12/2026"
   },
   "urn:lex:br:federal:lei:2025-07-14;15164": {
    "desde": "2026-12-26",
